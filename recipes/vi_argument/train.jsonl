@@ -1,0 +1,120 @@
+{"input": "Classify reasoning: Ba khách khen trà. Vậy mọi khách đều thích trà.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba khách khen trà. Vậy cả ba khách ấy thích trà.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu trà nóng thì cốc ấm. Trà không nóng. Vậy cốc không ấm.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu trà nóng thì cốc ấm. Trà không nóng. Vậy cốc ấm.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Trà này ngon vì trà này ngon.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Trà này ngon vì một thợ sửa xe nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai chuyến xe đến sớm. Vậy mọi chuyến xe đều đến sớm.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai chuyến xe đến sớm. Vậy cả hai chuyến ấy đến sớm.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu xe hỏng thì chuyến bị hủy. Xe không hỏng. Vậy chuyến không bị hủy.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu xe hỏng thì chuyến bị hủy. Xe không hỏng. Vậy chuyến bị hủy.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Tuyến xe này tốt vì tuyến xe này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Tuyến xe này tốt vì một ca sĩ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba hạt đậu đã nảy mầm. Vậy mọi hạt đậu đều nảy mầm.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba hạt đậu đã nảy mầm. Vậy cả ba hạt ấy đã nảy mầm.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu đất khô thì cây héo. Đất không khô. Vậy cây không héo.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu đất khô thì cây héo. Đất không khô. Vậy cây héo.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Giống đậu này tốt vì giống đậu này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Giống đậu này tốt vì một diễn viên nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai sách mượn có lỗi in. Vậy mọi sách ở thư viện đều có lỗi in.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai sách mượn có lỗi in. Vậy cả hai sách ấy có lỗi in.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu sách rách thì phải sửa. Sách không rách. Vậy không phải sửa sách.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu sách rách thì phải sửa. Sách không rách. Vậy phải sửa sách.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Sách này đáng đọc vì sách này đáng đọc.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Sách này đáng đọc vì một vận động viên nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba ổ bánh thử đều giòn. Vậy mọi ổ bánh ở tiệm đều giòn.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba ổ bánh thử đều giòn. Vậy cả ba ổ ấy đều giòn.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu bánh cháy thì bị bỏ. Bánh không cháy. Vậy bánh không bị bỏ.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu bánh cháy thì bị bỏ. Bánh không cháy. Vậy bánh bị bỏ.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Bánh này ngon vì bánh này ngon.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Bánh này ngon vì một thợ điện nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai bài thi thử đều dễ. Vậy mọi bài thi đều dễ.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai bài thi thử đều dễ. Vậy cả hai bài ấy đều dễ.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu chép bài thì bị phạt. Không chép bài. Vậy không bị phạt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu chép bài thì bị phạt. Không chép bài. Vậy bị phạt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Đề thi này hay vì đề thi này hay.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Đề thi này hay vì một đầu bếp nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba pin thử đều bền. Vậy mọi pin của hãng đều bền.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba pin thử đều bền. Vậy cả ba pin ấy đều bền.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu pin cạn thì đèn tắt. Pin không cạn. Vậy đèn không tắt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu pin cạn thì đèn tắt. Pin không cạn. Vậy đèn tắt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Pin này an toàn vì pin này an toàn.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Pin này an toàn vì một nhà thơ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai bệnh nhân khen phòng khám. Vậy mọi bệnh nhân đều khen phòng khám.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai bệnh nhân khen phòng khám. Vậy cả hai bệnh nhân ấy khen phòng khám.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu sốt thì cần khám. Không sốt. Vậy không cần khám.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu sốt thì cần khám. Không sốt. Vậy cần khám.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Thuốc này hiệu quả vì thuốc này hiệu quả.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Thuốc này hiệu quả vì một cầu thủ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba buổi sáng có mưa. Vậy mọi buổi sáng đều có mưa.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba buổi sáng có mưa. Vậy cả ba buổi ấy có mưa.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu bão đến thì cảng đóng. Bão không đến. Vậy cảng không đóng.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu bão đến thì cảng đóng. Bão không đến. Vậy cảng đóng.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Dự báo này đúng vì dự báo này đúng.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Dự báo này đúng vì một thợ may nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai máy thử có màn sáng. Vậy mọi máy của hãng đều có màn sáng.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai máy thử có màn sáng. Vậy cả hai máy ấy có màn sáng.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu máy rơi thì vỏ nứt. Máy không rơi. Vậy vỏ không nứt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu máy rơi thì vỏ nứt. Máy không rơi. Vậy vỏ nứt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Máy này tốt vì máy này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Máy này tốt vì một người mẫu nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba bao gạo thử đều thơm. Vậy mọi bao gạo trong kho đều thơm.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba bao gạo thử đều thơm. Vậy cả ba bao ấy đều thơm.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu kho dột thì gạo ướt. Kho không dột. Vậy gạo không ướt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu kho dột thì gạo ướt. Kho không dột. Vậy gạo ướt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Gạo này sạch vì gạo này sạch.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Gạo này sạch vì một tay đua nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai học viên bơi giỏi. Vậy mọi học viên đều bơi giỏi.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai học viên bơi giỏi. Vậy cả hai học viên ấy bơi giỏi.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu hồ bẩn thì đóng hồ. Hồ không bẩn. Vậy không đóng hồ.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu hồ bẩn thì đóng hồ. Hồ không bẩn. Vậy đóng hồ.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Bơi kiểu này tốt vì bơi kiểu này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Bơi kiểu này tốt vì một thợ mộc nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba bưu kiện đến muộn. Vậy mọi bưu kiện đều đến muộn.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba bưu kiện đến muộn. Vậy cả ba kiện ấy đến muộn.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu thiếu tem thì thư bị trả. Thư không thiếu tem. Vậy thư không bị trả.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu thiếu tem thì thư bị trả. Thư không thiếu tem. Vậy thư bị trả.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Dịch vụ này tốt vì dịch vụ này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Dịch vụ này tốt vì một ca sĩ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai khách thích tranh. Vậy mọi khách đều thích tranh.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai khách thích tranh. Vậy cả hai khách ấy thích tranh.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu tranh giả thì bị gỡ. Tranh không giả. Vậy tranh không bị gỡ.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu tranh giả thì bị gỡ. Tranh không giả. Vậy tranh bị gỡ.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Tranh này đẹp vì tranh này đẹp.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Tranh này đẹp vì một võ sĩ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba phòng xem đều sạch. Vậy mọi phòng khách sạn đều sạch.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba phòng xem đều sạch. Vậy cả ba phòng ấy đều sạch.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu có cháy thì chuông reo. Không có cháy. Vậy chuông không reo.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu có cháy thì chuông reo. Không có cháy. Vậy chuông reo.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Khách sạn này tốt vì khách sạn này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Khách sạn này tốt vì một nhà thơ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai đôi giày thử đều êm. Vậy mọi giày của hãng đều êm.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai đôi giày thử đều êm. Vậy cả hai đôi ấy đều êm.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu đế thủng thì chân ướt. Đế không thủng. Vậy chân không ướt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu đế thủng thì chân ướt. Đế không thủng. Vậy chân ướt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Giày này bền vì giày này bền.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Giày này bền vì một đầu bếp nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba cá bắt được đều nhỏ. Vậy mọi cá trong hồ đều nhỏ.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba cá bắt được đều nhỏ. Vậy cả ba cá ấy đều nhỏ.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu nước cạn thì cá chết. Nước không cạn. Vậy cá không chết.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu nước cạn thì cá chết. Nước không cạn. Vậy cá chết.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Cá này ăn được vì cá này ăn được.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Cá này ăn được vì một diễn viên nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai tờ in thử đều nhòe. Vậy mọi tờ máy in đều nhòe.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai tờ in thử đều nhòe. Vậy cả hai tờ ấy đều nhòe.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu hết mực thì bản in trắng. Không hết mực. Vậy bản in không trắng.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu hết mực thì bản in trắng. Không hết mực. Vậy bản in trắng.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Máy in này tốt vì máy in này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Máy in này tốt vì một vũ công nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba quầy ghé đều bán rẻ. Vậy mọi quầy trong chợ đều bán rẻ.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba quầy ghé đều bán rẻ. Vậy cả ba quầy ấy đều bán rẻ.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu chợ ngập thì quầy đóng. Chợ không ngập. Vậy quầy không đóng.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu chợ ngập thì quầy đóng. Chợ không ngập. Vậy quầy đóng.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Giá này hợp lý vì giá này hợp lý.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Giá này hợp lý vì một cầu thủ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai buổi diễn đều kín chỗ. Vậy mọi buổi diễn đều kín chỗ.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai buổi diễn đều kín chỗ. Vậy cả hai buổi ấy đều kín chỗ.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu mất điện thì loa tắt. Không mất điện. Vậy loa không tắt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu mất điện thì loa tắt. Không mất điện. Vậy loa tắt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Bản nhạc này hay vì bản nhạc này hay.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Bản nhạc này hay vì một thợ hàn nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}

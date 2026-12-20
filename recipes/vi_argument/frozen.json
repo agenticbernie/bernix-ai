@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "train.jsonl": "2350341cb7d9b84ace14a56de0f583adb130862703039b88901f4f94ce37a8a6",
+    "test.jsonl": "8cc5c0d7e1f095cc52a3eea46d7c7490306087dbf402facad87715a3c2f2e0ef",
+    "metadata.json": "6dd9860dd0f67e2ec362fc9df20eca5edabfd0a7abcb9f7e54a773fcbf1bcf0a"
+  }
+}

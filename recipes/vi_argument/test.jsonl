@@ -1,0 +1,30 @@
+{"input": "Classify reasoning: Ba thẻ thử đều mở được cổng. Vậy mọi thẻ đều mở được cổng.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba thẻ thử đều mở được cổng. Vậy cả ba thẻ ấy mở được cổng.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu thẻ hết hạn thì cổng khóa. Thẻ chưa hết hạn. Vậy cổng không khóa.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu thẻ hết hạn thì cổng khóa. Thẻ chưa hết hạn. Vậy cổng khóa.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Quy tắc cấp thẻ này an toàn vì quy tắc cấp thẻ này an toàn.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Quy tắc cấp thẻ này an toàn vì một đầu bếp nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai trụ cầu đo đều có vết nứt. Vậy mọi trụ cầu đều có vết nứt.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai trụ cầu đo đều có vết nứt. Vậy cả hai trụ ấy có vết nứt.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu tải quá mức thì cầu rung. Tải không quá mức. Vậy cầu không rung.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu tải quá mức thì cầu rung. Tải không quá mức. Vậy cầu rung.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Cầu này an toàn vì cầu này an toàn.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Cầu này an toàn vì một ca sĩ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba mảnh gốm tìm thấy đều đỏ. Vậy mọi gốm ở di chỉ đều đỏ.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba mảnh gốm tìm thấy đều đỏ. Vậy cả ba mảnh ấy đều đỏ.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu mộ bị đào thì niêm phong rách. Mộ không bị đào. Vậy niêm phong không rách.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu mộ bị đào thì niêm phong rách. Mộ không bị đào. Vậy niêm phong rách.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Cổ vật này là thật vì cổ vật này là thật.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Cổ vật này là thật vì một cầu thủ nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Hai thùng kiểm tra có lẫn nhựa. Vậy mọi thùng đều có lẫn nhựa.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Hai thùng kiểm tra có lẫn nhựa. Vậy cả hai thùng ấy có lẫn nhựa.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu lẫn dầu thì giấy bị loại. Giấy không lẫn dầu. Vậy giấy không bị loại.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu lẫn dầu thì giấy bị loại. Giấy không lẫn dầu. Vậy giấy bị loại.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Cách tái chế này tốt vì cách tái chế này tốt.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Cách tái chế này tốt vì một diễn viên nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}
+{"input": "Classify reasoning: Ba ca kiểm thử đều đạt. Vậy mọi ca kiểm thử đều đạt.\nLabel:", "output": "KHAI_QUAT_VOI"}
+{"input": "Classify reasoning: Ba ca kiểm thử đều đạt. Vậy cả ba ca ấy đều đạt.\nLabel:", "output": "HOP_LE"}
+{"input": "Classify reasoning: Nếu mã lỗi thì kiểm thử trượt. Mã không lỗi. Vậy kiểm thử không trượt.\nLabel:", "output": "PHU_DINH_TIEN_DE"}
+{"input": "Classify reasoning: Nếu mã lỗi thì kiểm thử trượt. Mã không lỗi. Vậy kiểm thử trượt.\nLabel:", "output": "CHUA_DU_DU_KIEN"}
+{"input": "Classify reasoning: Phần mềm này an toàn vì phần mềm này an toàn.\nLabel:", "output": "LAP_LUAN_VONG_TRON"}
+{"input": "Classify reasoning: Phần mềm này an toàn vì một người mẫu nói vậy.\nLabel:", "output": "VIEN_DAN_SAI_THAM_QUYEN"}

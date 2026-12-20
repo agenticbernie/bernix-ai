@@ -44,3 +44,17 @@ Stop the local server before acceptance tests (they use port 18765):
 ```
 
 These use a real MCP Streamable HTTP client and real model weights; first run downloads the model. See [measured results](reports/RESULTS.md). Source licenses and attribution are in [third_party](third_party/README.md).
+
+## Vietnamese argument classification recipe
+
+[Recipe and rubric](recipes/vi_argument/README.md): 120 train / 30 held-out examples, six Vietnamese argument labels, separate group/pair metadata, frozen hashes, real-tokenizer length checks, offline CPU training and deterministic base-vs-adapter comparison. The general MCP JSONL API, approval flow and deployment/security settings are unchanged.
+
+```bash
+python3 -m unittest tests.test_argument_recipe -v
+.venv/bin/python -m bernix.argument_recipe validate --tokenizer
+.venv/bin/python -m bernix.argument_recipe train --steps 120 --output var/vi-argument-new-run
+.venv/bin/python -m bernix.argument_recipe compare \
+  --adapter var/vi-argument-new-run/adapter --output var/vi-argument-new-comparison
+```
+
+Use fresh output directories; weights must already be cached. Run the two-step smoke in the recipe first. See [measured recipe results](reports/VI_ARGUMENT_RESULTS.md), including invalid outputs and Vietnamese vocabulary limitations; a completed training job is not evidence that the adapter improves on the base.

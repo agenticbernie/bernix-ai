@@ -1,0 +1,232 @@
+{
+  "base_model": "google/flan-t5-small",
+  "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "dataset_sha256": {
+    "train.jsonl": "2350341cb7d9b84ace14a56de0f583adb130862703039b88901f4f94ce37a8a6",
+    "test.jsonl": "8cc5c0d7e1f095cc52a3eea46d7c7490306087dbf402facad87715a3c2f2e0ef",
+    "metadata.json": "6dd9860dd0f67e2ec362fc9df20eca5edabfd0a7abcb9f7e54a773fcbf1bcf0a"
+  },
+  "adapter_sha256": "94157f359f78362163280edaffcfcffb93f58d569ffa4e45e588eec42751341f",
+  "training_manifest": {
+    "dataset_sha256": "2350341cb7d9b84ace14a56de0f583adb130862703039b88901f4f94ce37a8a6",
+    "base_model": "google/flan-t5-small",
+    "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "parameters": 76961152,
+    "trainable_parameters": 344064,
+    "training_loss": 5.903221563498179,
+    "steps": 120,
+    "batch_size": 1,
+    "precision": "fp32",
+    "device": "cpu",
+    "elapsed_seconds": 49.124,
+    "rss_start_bytes": 455512064,
+    "rss_peak_bytes": 834654208,
+    "smoke_quality_claim": false
+  },
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 64,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 0,
+    "bos_token_id": null,
+    "eos_token_id": 1,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": 0,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.6"
+  },
+  "input_max_length": 128,
+  "truncation": false,
+  "device": "cpu",
+  "seed": 42,
+  "versions": {
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "tokenizers": "0.22.2",
+    "datasets": "4.8.5"
+  },
+  "tokens": {
+    "train": {
+      "examples": 120,
+      "max_input_tokens": 67,
+      "max_output_tokens": 16,
+      "inputs_with_unknown_tokens": 120,
+      "input_unknown_token_count": 893,
+      "output_unknown_token_count": 0,
+      "truncated_examples": 0
+    },
+    "test": {
+      "examples": 30,
+      "max_input_tokens": 72,
+      "max_output_tokens": 16,
+      "inputs_with_unknown_tokens": 30,
+      "input_unknown_token_count": 286,
+      "output_unknown_token_count": 0,
+      "truncated_examples": 0
+    }
+  },
+  "base": {
+    "correct": 0,
+    "total": 30,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "pairs_both_correct": 0,
+    "pairs_total": 15,
+    "hop_le_total": 5,
+    "hop_le_as_fallacy": 0,
+    "hop_le_as_insufficient": 0,
+    "hop_le_wrong_total": 5,
+    "invalid_outputs": 30,
+    "per_label": {
+      "KHAI_QUAT_VOI": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "PHU_DINH_TIEN_DE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "LAP_LUAN_VONG_TRON": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "VIEN_DAN_SAI_THAM_QUYEN": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "HOP_LE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "CHUA_DU_DU_KIEN": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      }
+    }
+  },
+  "adapter": {
+    "correct": 0,
+    "total": 30,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "pairs_both_correct": 0,
+    "pairs_total": 15,
+    "hop_le_total": 5,
+    "hop_le_as_fallacy": 0,
+    "hop_le_as_insufficient": 0,
+    "hop_le_wrong_total": 5,
+    "invalid_outputs": 30,
+    "per_label": {
+      "KHAI_QUAT_VOI": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "PHU_DINH_TIEN_DE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "LAP_LUAN_VONG_TRON": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "VIEN_DAN_SAI_THAM_QUYEN": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "HOP_LE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      },
+      "CHUA_DU_DU_KIEN": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0
+      }
+    }
+  },
+  "changed_predictions": 13,
+  "adapter_only_correct": 0,
+  "base_only_correct": 0,
+  "interpretation": "No evidence of improvement on both accuracy and macro-F1; stop, do not tune on test."
+}

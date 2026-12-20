@@ -1,0 +1,18 @@
+{
+  "comparisons": 2,
+  "same_adapter": true,
+  "same_frozen_dataset": true,
+  "same_generation_settings": true,
+  "files": [
+    {
+      "file": "metrics.json",
+      "byte_identical": true,
+      "sha256": "6cff2cde5baaaec1b000dfd68851f2d98305699f78cfd9b774d18a0a3e6b7da6"
+    },
+    {
+      "file": "predictions.jsonl",
+      "byte_identical": true,
+      "sha256": "b5ab85e5d519af3407011256f0a5f3db88b0ba0c229df048616299aef7f6d2e7"
+    }
+  ]
+}

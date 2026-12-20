@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "tea-1",
+    "split": "train",
+    "row": 0,
+    "group_id": "tea",
+    "pair_id": "tea-1"
+  },
+  {
+    "id": "tea-2",
+    "split": "train",
+    "row": 1,
+    "group_id": "tea",
+    "pair_id": "tea-1"
+  },
+  {
+    "id": "tea-3",
+    "split": "train",
+    "row": 2,
+    "group_id": "tea",
+    "pair_id": "tea-2"
+  },
+  {
+    "id": "tea-4",
+    "split": "train",
+    "row": 3,
+    "group_id": "tea",
+    "pair_id": "tea-2"
+  },
+  {
+    "id": "tea-5",
+    "split": "train",
+    "row": 4,
+    "group_id": "tea",
+    "pair_id": "tea-3"
+  },
+  {
+    "id": "tea-6",
+    "split": "train",
+    "row": 5,
+    "group_id": "tea",
+    "pair_id": "tea-3"
+  },
+  {
+    "id": "bus-1",
+    "split": "train",
+    "row": 6,
+    "group_id": "bus",
+    "pair_id": "bus-1"
+  },
+  {
+    "id": "bus-2",
+    "split": "train",
+    "row": 7,
+    "group_id": "bus",
+    "pair_id": "bus-1"
+  },
+  {
+    "id": "bus-3",
+    "split": "train",
+    "row": 8,
+    "group_id": "bus",
+    "pair_id": "bus-2"
+  },
+  {
+    "id": "bus-4",
+    "split": "train",
+    "row": 9,
+    "group_id": "bus",
+    "pair_id": "bus-2"
+  },
+  {
+    "id": "bus-5",
+    "split": "train",
+    "row": 10,
+    "group_id": "bus",
+    "pair_id": "bus-3"
+  },
+  {
+    "id": "bus-6",
+    "split": "train",
+    "row": 11,
+    "group_id": "bus",
+    "pair_id": "bus-3"
+  },
+  {
+    "id": "seed-1",
+    "split": "train",
+    "row": 12,
+    "group_id": "seed",
+    "pair_id": "seed-1"
+  },
+  {
+    "id": "seed-2",
+    "split": "train",
+    "row": 13,
+    "group_id": "seed",
+    "pair_id": "seed-1"
+  },
+  {
+    "id": "seed-3",
+    "split": "train",
+    "row": 14,
+    "group_id": "seed",
+    "pair_id": "seed-2"
+  },
+  {
+    "id": "seed-4",
+    "split": "train",
+    "row": 15,
+    "group_id": "seed",
+    "pair_id": "seed-2"
+  },
+  {
+    "id": "seed-5",
+    "split": "train",
+    "row": 16,
+    "group_id": "seed",
+    "pair_id": "seed-3"
+  },
+  {
+    "id": "seed-6",
+    "split": "train",
+    "row": 17,
+    "group_id": "seed",
+    "pair_id": "seed-3"
+  },
+  {
+    "id": "library-1",
+    "split": "train",
+    "row": 18,
+    "group_id": "library",
+    "pair_id": "library-1"
+  },
+  {
+    "id": "library-2",
+    "split": "train",
+    "row": 19,
+    "group_id": "library",
+    "pair_id": "library-1"
+  },
+  {
+    "id": "library-3",
+    "split": "train",
+    "row": 20,
+    "group_id": "library",
+    "pair_id": "library-2"
+  },
+  {
+    "id": "library-4",
+    "split": "train",
+    "row": 21,
+    "group_id": "library",
+    "pair_id": "library-2"
+  },
+  {
+    "id": "library-5",
+    "split": "train",
+    "row": 22,
+    "group_id": "library",
+    "pair_id": "library-3"
+  },
+  {
+    "id": "library-6",
+    "split": "train",
+    "row": 23,
+    "group_id": "library",
+    "pair_id": "library-3"
+  },
+  {
+    "id": "bread-1",
+    "split": "train",
+    "row": 24,
+    "group_id": "bread",
+    "pair_id": "bread-1"
+  },
+  {
+    "id": "bread-2",
+    "split": "train",
+    "row": 25,
+    "group_id": "bread",
+    "pair_id": "bread-1"
+  },
+  {
+    "id": "bread-3",
+    "split": "train",
+    "row": 26,
+    "group_id": "bread",
+    "pair_id": "bread-2"
+  },
+  {
+    "id": "bread-4",
+    "split": "train",
+    "row": 27,
+    "group_id": "bread",
+    "pair_id": "bread-2"
+  },
+  {
+    "id": "bread-5",
+    "split": "train",
+    "row": 28,
+    "group_id": "bread",
+    "pair_id": "bread-3"
+  },
+  {
+    "id": "bread-6",
+    "split": "train",
+    "row": 29,
+    "group_id": "bread",
+    "pair_id": "bread-3"
+  },
+  {
+    "id": "exam-1",
+    "split": "train",
+    "row": 30,
+    "group_id": "exam",
+    "pair_id": "exam-1"
+  },
+  {
+    "id": "exam-2",
+    "split": "train",
+    "row": 31,
+    "group_id": "exam",
+    "pair_id": "exam-1"
+  },
+  {
+    "id": "exam-3",
+    "split": "train",
+    "row": 32,
+    "group_id": "exam",
+    "pair_id": "exam-2"
+  },
+  {
+    "id": "exam-4",
+    "split": "train",
+    "row": 33,
+    "group_id": "exam",
+    "pair_id": "exam-2"
+  },
+  {
+    "id": "exam-5",
+    "split": "train",
+    "row": 34,
+    "group_id": "exam",
+    "pair_id": "exam-3"
+  },
+  {
+    "id": "exam-6",
+    "split": "train",
+    "row": 35,
+    "group_id": "exam",
+    "pair_id": "exam-3"
+  },
+  {
+    "id": "battery-1",
+    "split": "train",
+    "row": 36,
+    "group_id": "battery",
+    "pair_id": "battery-1"
+  },
+  {
+    "id": "battery-2",
+    "split": "train",
+    "row": 37,
+    "group_id": "battery",
+    "pair_id": "battery-1"
+  },
+  {
+    "id": "battery-3",
+    "split": "train",
+    "row": 38,
+    "group_id": "battery",
+    "pair_id": "battery-2"
+  },
+  {
+    "id": "battery-4",
+    "split": "train",
+    "row": 39,
+    "group_id": "battery",
+    "pair_id": "battery-2"
+  },
+  {
+    "id": "battery-5",
+    "split": "train",
+    "row": 40,
+    "group_id": "battery",
+    "pair_id": "battery-3"
+  },
+  {
+    "id": "battery-6",
+    "split": "train",
+    "row": 41,
+    "group_id": "battery",
+    "pair_id": "battery-3"
+  },
+  {
+    "id": "clinic-1",
+    "split": "train",
+    "row": 42,
+    "group_id": "clinic",
+    "pair_id": "clinic-1"
+  },
+  {
+    "id": "clinic-2",
+    "split": "train",
+    "row": 43,
+    "group_id": "clinic",
+    "pair_id": "clinic-1"
+  },
+  {
+    "id": "clinic-3",
+    "split": "train",
+    "row": 44,
+    "group_id": "clinic",
+    "pair_id": "clinic-2"
+  },
+  {
+    "id": "clinic-4",
+    "split": "train",
+    "row": 45,
+    "group_id": "clinic",
+    "pair_id": "clinic-2"
+  },
+  {
+    "id": "clinic-5",
+    "split": "train",
+    "row": 46,
+    "group_id": "clinic",
+    "pair_id": "clinic-3"
+  },
+  {
+    "id": "clinic-6",
+    "split": "train",
+    "row": 47,
+    "group_id": "clinic",
+    "pair_id": "clinic-3"
+  },
+  {
+    "id": "rain-1",
+    "split": "train",
+    "row": 48,
+    "group_id": "rain",
+    "pair_id": "rain-1"
+  },
+  {
+    "id": "rain-2",
+    "split": "train",
+    "row": 49,
+    "group_id": "rain",
+    "pair_id": "rain-1"
+  },
+  {
+    "id": "rain-3",
+    "split": "train",
+    "row": 50,
+    "group_id": "rain",
+    "pair_id": "rain-2"
+  },
+  {
+    "id": "rain-4",
+    "split": "train",
+    "row": 51,
+    "group_id": "rain",
+    "pair_id": "rain-2"
+  },
+  {
+    "id": "rain-5",
+    "split": "train",
+    "row": 52,
+    "group_id": "rain",
+    "pair_id": "rain-3"
+  },
+  {
+    "id": "rain-6",
+    "split": "train",
+    "row": 53,
+    "group_id": "rain",
+    "pair_id": "rain-3"
+  },
+  {
+    "id": "phone-1",
+    "split": "train",
+    "row": 54,
+    "group_id": "phone",
+    "pair_id": "phone-1"
+  },
+  {
+    "id": "phone-2",
+    "split": "train",
+    "row": 55,
+    "group_id": "phone",
+    "pair_id": "phone-1"
+  },
+  {
+    "id": "phone-3",
+    "split": "train",
+    "row": 56,
+    "group_id": "phone",
+    "pair_id": "phone-2"
+  },
+  {
+    "id": "phone-4",
+    "split": "train",
+    "row": 57,
+    "group_id": "phone",
+    "pair_id": "phone-2"
+  },
+  {
+    "id": "phone-5",
+    "split": "train",
+    "row": 58,
+    "group_id": "phone",
+    "pair_id": "phone-3"
+  },
+  {
+    "id": "phone-6",
+    "split": "train",
+    "row": 59,
+    "group_id": "phone",
+    "pair_id": "phone-3"
+  },
+  {
+    "id": "rice-1",
+    "split": "train",
+    "row": 60,
+    "group_id": "rice",
+    "pair_id": "rice-1"
+  },
+  {
+    "id": "rice-2",
+    "split": "train",
+    "row": 61,
+    "group_id": "rice",
+    "pair_id": "rice-1"
+  },
+  {
+    "id": "rice-3",
+    "split": "train",
+    "row": 62,
+    "group_id": "rice",
+    "pair_id": "rice-2"
+  },
+  {
+    "id": "rice-4",
+    "split": "train",
+    "row": 63,
+    "group_id": "rice",
+    "pair_id": "rice-2"
+  },
+  {
+    "id": "rice-5",
+    "split": "train",
+    "row": 64,
+    "group_id": "rice",
+    "pair_id": "rice-3"
+  },
+  {
+    "id": "rice-6",
+    "split": "train",
+    "row": 65,
+    "group_id": "rice",
+    "pair_id": "rice-3"
+  },
+  {
+    "id": "swim-1",
+    "split": "train",
+    "row": 66,
+    "group_id": "swim",
+    "pair_id": "swim-1"
+  },
+  {
+    "id": "swim-2",
+    "split": "train",
+    "row": 67,
+    "group_id": "swim",
+    "pair_id": "swim-1"
+  },
+  {
+    "id": "swim-3",
+    "split": "train",
+    "row": 68,
+    "group_id": "swim",
+    "pair_id": "swim-2"
+  },
+  {
+    "id": "swim-4",
+    "split": "train",
+    "row": 69,
+    "group_id": "swim",
+    "pair_id": "swim-2"
+  },
+  {
+    "id": "swim-5",
+    "split": "train",
+    "row": 70,
+    "group_id": "swim",
+    "pair_id": "swim-3"
+  },
+  {
+    "id": "swim-6",
+    "split": "train",
+    "row": 71,
+    "group_id": "swim",
+    "pair_id": "swim-3"
+  },
+  {
+    "id": "parcel-1",
+    "split": "train",
+    "row": 72,
+    "group_id": "parcel",
+    "pair_id": "parcel-1"
+  },
+  {
+    "id": "parcel-2",
+    "split": "train",
+    "row": 73,
+    "group_id": "parcel",
+    "pair_id": "parcel-1"
+  },
+  {
+    "id": "parcel-3",
+    "split": "train",
+    "row": 74,
+    "group_id": "parcel",
+    "pair_id": "parcel-2"
+  },
+  {
+    "id": "parcel-4",
+    "split": "train",
+    "row": 75,
+    "group_id": "parcel",
+    "pair_id": "parcel-2"
+  },
+  {
+    "id": "parcel-5",
+    "split": "train",
+    "row": 76,
+    "group_id": "parcel",
+    "pair_id": "parcel-3"
+  },
+  {
+    "id": "parcel-6",
+    "split": "train",
+    "row": 77,
+    "group_id": "parcel",
+    "pair_id": "parcel-3"
+  },
+  {
+    "id": "museum-1",
+    "split": "train",
+    "row": 78,
+    "group_id": "museum",
+    "pair_id": "museum-1"
+  },
+  {
+    "id": "museum-2",
+    "split": "train",
+    "row": 79,
+    "group_id": "museum",
+    "pair_id": "museum-1"
+  },
+  {
+    "id": "museum-3",
+    "split": "train",
+    "row": 80,
+    "group_id": "museum",
+    "pair_id": "museum-2"
+  },
+  {
+    "id": "museum-4",
+    "split": "train",
+    "row": 81,
+    "group_id": "museum",
+    "pair_id": "museum-2"
+  },
+  {
+    "id": "museum-5",
+    "split": "train",
+    "row": 82,
+    "group_id": "museum",
+    "pair_id": "museum-3"
+  },
+  {
+    "id": "museum-6",
+    "split": "train",
+    "row": 83,
+    "group_id": "museum",
+    "pair_id": "museum-3"
+  },
+  {
+    "id": "hotel-1",
+    "split": "train",
+    "row": 84,
+    "group_id": "hotel",
+    "pair_id": "hotel-1"
+  },
+  {
+    "id": "hotel-2",
+    "split": "train",
+    "row": 85,
+    "group_id": "hotel",
+    "pair_id": "hotel-1"
+  },
+  {
+    "id": "hotel-3",
+    "split": "train",
+    "row": 86,
+    "group_id": "hotel",
+    "pair_id": "hotel-2"
+  },
+  {
+    "id": "hotel-4",
+    "split": "train",
+    "row": 87,
+    "group_id": "hotel",
+    "pair_id": "hotel-2"
+  },
+  {
+    "id": "hotel-5",
+    "split": "train",
+    "row": 88,
+    "group_id": "hotel",
+    "pair_id": "hotel-3"
+  },
+  {
+    "id": "hotel-6",
+    "split": "train",
+    "row": 89,
+    "group_id": "hotel",
+    "pair_id": "hotel-3"
+  },
+  {
+    "id": "shoe-1",
+    "split": "train",
+    "row": 90,
+    "group_id": "shoe",
+    "pair_id": "shoe-1"
+  },
+  {
+    "id": "shoe-2",
+    "split": "train",
+    "row": 91,
+    "group_id": "shoe",
+    "pair_id": "shoe-1"
+  },
+  {
+    "id": "shoe-3",
+    "split": "train",
+    "row": 92,
+    "group_id": "shoe",
+    "pair_id": "shoe-2"
+  },
+  {
+    "id": "shoe-4",
+    "split": "train",
+    "row": 93,
+    "group_id": "shoe",
+    "pair_id": "shoe-2"
+  },
+  {
+    "id": "shoe-5",
+    "split": "train",
+    "row": 94,
+    "group_id": "shoe",
+    "pair_id": "shoe-3"
+  },
+  {
+    "id": "shoe-6",
+    "split": "train",
+    "row": 95,
+    "group_id": "shoe",
+    "pair_id": "shoe-3"
+  },
+  {
+    "id": "fish-1",
+    "split": "train",
+    "row": 96,
+    "group_id": "fish",
+    "pair_id": "fish-1"
+  },
+  {
+    "id": "fish-2",
+    "split": "train",
+    "row": 97,
+    "group_id": "fish",
+    "pair_id": "fish-1"
+  },
+  {
+    "id": "fish-3",
+    "split": "train",
+    "row": 98,
+    "group_id": "fish",
+    "pair_id": "fish-2"
+  },
+  {
+    "id": "fish-4",
+    "split": "train",
+    "row": 99,
+    "group_id": "fish",
+    "pair_id": "fish-2"
+  },
+  {
+    "id": "fish-5",
+    "split": "train",
+    "row": 100,
+    "group_id": "fish",
+    "pair_id": "fish-3"
+  },
+  {
+    "id": "fish-6",
+    "split": "train",
+    "row": 101,
+    "group_id": "fish",
+    "pair_id": "fish-3"
+  },
+  {
+    "id": "printer-1",
+    "split": "train",
+    "row": 102,
+    "group_id": "printer",
+    "pair_id": "printer-1"
+  },
+  {
+    "id": "printer-2",
+    "split": "train",
+    "row": 103,
+    "group_id": "printer",
+    "pair_id": "printer-1"
+  },
+  {
+    "id": "printer-3",
+    "split": "train",
+    "row": 104,
+    "group_id": "printer",
+    "pair_id": "printer-2"
+  },
+  {
+    "id": "printer-4",
+    "split": "train",
+    "row": 105,
+    "group_id": "printer",
+    "pair_id": "printer-2"
+  },
+  {
+    "id": "printer-5",
+    "split": "train",
+    "row": 106,
+    "group_id": "printer",
+    "pair_id": "printer-3"
+  },
+  {
+    "id": "printer-6",
+    "split": "train",
+    "row": 107,
+    "group_id": "printer",
+    "pair_id": "printer-3"
+  },
+  {
+    "id": "market-1",
+    "split": "train",
+    "row": 108,
+    "group_id": "market",
+    "pair_id": "market-1"
+  },
+  {
+    "id": "market-2",
+    "split": "train",
+    "row": 109,
+    "group_id": "market",
+    "pair_id": "market-1"
+  },
+  {
+    "id": "market-3",
+    "split": "train",
+    "row": 110,
+    "group_id": "market",
+    "pair_id": "market-2"
+  },
+  {
+    "id": "market-4",
+    "split": "train",
+    "row": 111,
+    "group_id": "market",
+    "pair_id": "market-2"
+  },
+  {
+    "id": "market-5",
+    "split": "train",
+    "row": 112,
+    "group_id": "market",
+    "pair_id": "market-3"
+  },
+  {
+    "id": "market-6",
+    "split": "train",
+    "row": 113,
+    "group_id": "market",
+    "pair_id": "market-3"
+  },
+  {
+    "id": "music-1",
+    "split": "train",
+    "row": 114,
+    "group_id": "music",
+    "pair_id": "music-1"
+  },
+  {
+    "id": "music-2",
+    "split": "train",
+    "row": 115,
+    "group_id": "music",
+    "pair_id": "music-1"
+  },
+  {
+    "id": "music-3",
+    "split": "train",
+    "row": 116,
+    "group_id": "music",
+    "pair_id": "music-2"
+  },
+  {
+    "id": "music-4",
+    "split": "train",
+    "row": 117,
+    "group_id": "music",
+    "pair_id": "music-2"
+  },
+  {
+    "id": "music-5",
+    "split": "train",
+    "row": 118,
+    "group_id": "music",
+    "pair_id": "music-3"
+  },
+  {
+    "id": "music-6",
+    "split": "train",
+    "row": 119,
+    "group_id": "music",
+    "pair_id": "music-3"
+  },
+  {
+    "id": "badge-1",
+    "split": "test",
+    "row": 0,
+    "group_id": "badge",
+    "pair_id": "badge-1"
+  },
+  {
+    "id": "badge-2",
+    "split": "test",
+    "row": 1,
+    "group_id": "badge",
+    "pair_id": "badge-1"
+  },
+  {
+    "id": "badge-3",
+    "split": "test",
+    "row": 2,
+    "group_id": "badge",
+    "pair_id": "badge-2"
+  },
+  {
+    "id": "badge-4",
+    "split": "test",
+    "row": 3,
+    "group_id": "badge",
+    "pair_id": "badge-2"
+  },
+  {
+    "id": "badge-5",
+    "split": "test",
+    "row": 4,
+    "group_id": "badge",
+    "pair_id": "badge-3"
+  },
+  {
+    "id": "badge-6",
+    "split": "test",
+    "row": 5,
+    "group_id": "badge",
+    "pair_id": "badge-3"
+  },
+  {
+    "id": "bridge-1",
+    "split": "test",
+    "row": 6,
+    "group_id": "bridge",
+    "pair_id": "bridge-1"
+  },
+  {
+    "id": "bridge-2",
+    "split": "test",
+    "row": 7,
+    "group_id": "bridge",
+    "pair_id": "bridge-1"
+  },
+  {
+    "id": "bridge-3",
+    "split": "test",
+    "row": 8,
+    "group_id": "bridge",
+    "pair_id": "bridge-2"
+  },
+  {
+    "id": "bridge-4",
+    "split": "test",
+    "row": 9,
+    "group_id": "bridge",
+    "pair_id": "bridge-2"
+  },
+  {
+    "id": "bridge-5",
+    "split": "test",
+    "row": 10,
+    "group_id": "bridge",
+    "pair_id": "bridge-3"
+  },
+  {
+    "id": "bridge-6",
+    "split": "test",
+    "row": 11,
+    "group_id": "bridge",
+    "pair_id": "bridge-3"
+  },
+  {
+    "id": "pottery-1",
+    "split": "test",
+    "row": 12,
+    "group_id": "pottery",
+    "pair_id": "pottery-1"
+  },
+  {
+    "id": "pottery-2",
+    "split": "test",
+    "row": 13,
+    "group_id": "pottery",
+    "pair_id": "pottery-1"
+  },
+  {
+    "id": "pottery-3",
+    "split": "test",
+    "row": 14,
+    "group_id": "pottery",
+    "pair_id": "pottery-2"
+  },
+  {
+    "id": "pottery-4",
+    "split": "test",
+    "row": 15,
+    "group_id": "pottery",
+    "pair_id": "pottery-2"
+  },
+  {
+    "id": "pottery-5",
+    "split": "test",
+    "row": 16,
+    "group_id": "pottery",
+    "pair_id": "pottery-3"
+  },
+  {
+    "id": "pottery-6",
+    "split": "test",
+    "row": 17,
+    "group_id": "pottery",
+    "pair_id": "pottery-3"
+  },
+  {
+    "id": "recycle-1",
+    "split": "test",
+    "row": 18,
+    "group_id": "recycle",
+    "pair_id": "recycle-1"
+  },
+  {
+    "id": "recycle-2",
+    "split": "test",
+    "row": 19,
+    "group_id": "recycle",
+    "pair_id": "recycle-1"
+  },
+  {
+    "id": "recycle-3",
+    "split": "test",
+    "row": 20,
+    "group_id": "recycle",
+    "pair_id": "recycle-2"
+  },
+  {
+    "id": "recycle-4",
+    "split": "test",
+    "row": 21,
+    "group_id": "recycle",
+    "pair_id": "recycle-2"
+  },
+  {
+    "id": "recycle-5",
+    "split": "test",
+    "row": 22,
+    "group_id": "recycle",
+    "pair_id": "recycle-3"
+  },
+  {
+    "id": "recycle-6",
+    "split": "test",
+    "row": 23,
+    "group_id": "recycle",
+    "pair_id": "recycle-3"
+  },
+  {
+    "id": "software-1",
+    "split": "test",
+    "row": 24,
+    "group_id": "software",
+    "pair_id": "software-1"
+  },
+  {
+    "id": "software-2",
+    "split": "test",
+    "row": 25,
+    "group_id": "software",
+    "pair_id": "software-1"
+  },
+  {
+    "id": "software-3",
+    "split": "test",
+    "row": 26,
+    "group_id": "software",
+    "pair_id": "software-2"
+  },
+  {
+    "id": "software-4",
+    "split": "test",
+    "row": 27,
+    "group_id": "software",
+    "pair_id": "software-2"
+  },
+  {
+    "id": "software-5",
+    "split": "test",
+    "row": 28,
+    "group_id": "software",
+    "pair_id": "software-3"
+  },
+  {
+    "id": "software-6",
+    "split": "test",
+    "row": 29,
+    "group_id": "software",
+    "pair_id": "software-3"
+  }
+]
