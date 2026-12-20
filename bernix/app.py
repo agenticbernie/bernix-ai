@@ -56,6 +56,23 @@ async def lifespan(app):
     lock.close()
 
 
+def extra_allowed_hosts(raw: str | None = None) -> list[str]:
+    """Parse exact host[:port] entries; wildcard entries are deliberately rejected."""
+    value = os.getenv("BERNIX_EXTRA_ALLOWED_HOSTS", "") if raw is None else raw
+    hosts = []
+    for item in value.split(","):
+        host = item.strip()
+        if not host:
+            continue
+        if "*" in host or "/" in host or "@" in host or "\\" in host:
+            raise ValueError(f"invalid allowed host entry: {host!r}")
+        parsed = urlparse("//" + host)
+        if not parsed.hostname or parsed.path or parsed.query or parsed.fragment:
+            raise ValueError(f"invalid allowed host entry: {host!r}")
+        hosts.append(host)
+    return hosts
+
+
 app = FastAPI(title="Bernix AI", docs_url=None, redoc_url=None, lifespan=lifespan)
 mcp = FastMCP(
     "Bernix AI",
@@ -68,6 +85,7 @@ mcp = FastMCP(
             "127.0.0.1:*",
             "localhost:*",
             urlparse(os.getenv("BERNIX_PUBLIC_URL", "http://localhost:8000")).netloc,
+            *extra_allowed_hosts(),
         ],
         allowed_origins=[os.getenv("BERNIX_PUBLIC_URL", "http://localhost:8000")],
     ),

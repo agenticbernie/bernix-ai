@@ -14,7 +14,7 @@ export BERNIX_TOKENS_JSON='{"replace-with-a-long-random-token":"your-user-id"}'
 .venv/bin/python -m uvicorn bernix.app:app --host 127.0.0.1 --port "${PORT:-8000}" --workers 1 --no-access-log
 ```
 
-MCP endpoint: `/mcp/`, Bearer authentication. User identity is derived from the validated token, never a caller-supplied owner header. Development tokens are for local clients only. See [deployment and OAuth](docs/DEPLOY.md) before exposing the service.
+MCP endpoint: `/mcp/`, Bearer authentication. User identity is derived from the validated token, never a caller-supplied owner header. Development tokens are for local clients only. Set `BERNIX_EXTRA_ALLOWED_HOSTS` to exact comma-separated `host[:port]` entries when an internal proxy sends a different Host header; wildcards are rejected. `BERNIX_PUBLIC_URL` stays allowlisted and DNS rebinding protection remains enabled. Configure proxies to preserve the configured Host; Bernix does not trust arbitrary `X-Forwarded-Host`. See [deployment and OAuth](docs/DEPLOY.md) before exposing the service.
 
 ## Dot workflow
 
