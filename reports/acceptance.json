@@ -1,0 +1,37 @@
+{
+  "expired_download_rejected": true,
+  "job_id": "b8511fd985db4687bb92c88582349161",
+  "manifest": {
+    "dataset_sha256": "29cfc9e6d79e6ee84750af7d7e04558de6159cbc0f66e624cfa3646d0b1c25ce",
+    "base_model": "google/flan-t5-small",
+    "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "parameters": 76961152,
+    "trainable_parameters": 344064,
+    "training_loss": 4.387030172348022,
+    "steps": 5,
+    "batch_size": 1,
+    "precision": "fp32",
+    "device": "cpu",
+    "elapsed_seconds": 7.77,
+    "rss_start_bytes": 461770752,
+    "rss_peak_bytes": 840683520,
+    "smoke_quality_claim": false,
+    "pipeline_elapsed_seconds": 44.99472765001701,
+    "api_and_child_peak_rss_sampled_bytes": 926220288,
+    "reload_verified": true,
+    "unseen_probe": {
+      "input": "Bernix unseen reload probe: classify a ticket about resetting a password.",
+      "output": "Bernix has a reload probe: classify a ticket about resetting a password."
+    }
+  },
+  "max_status_latency_seconds": 0.09156742302002385,
+  "download_members": [
+    "tokenizer_config.json",
+    "adapter_model.safetensors",
+    "manifest.json",
+    "tokenizer.json",
+    "adapter_config.json",
+    "special_tokens_map.json"
+  ],
+  "restart_persistence": true
+}

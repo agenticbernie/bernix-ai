@@ -1,0 +1,6 @@
+{
+  "crash_restart": "interrupted",
+  "timeout": "timed_out",
+  "single_job_gate": true,
+  "approval_gate": true
+}

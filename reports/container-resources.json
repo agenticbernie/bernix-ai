@@ -1,0 +1,12 @@
+{
+  "data_dir": "/data/bernix",
+  "storage_marker": "{\"id\": \"f9c33c5dd2e14b02af5bc01219776c1b\"}",
+  "disk_total_bytes": 114008985600,
+  "disk_free_bytes": 9142300672,
+  "memory_max": "4294967296",
+  "memory_peak": "458444800",
+  "cpu_max": "125000 100000",
+  "cpu_quota_us": null,
+  "cpu_period_us": null,
+  "persistence_across_redeploy": "must compare storage marker after actual redeploy"
+}

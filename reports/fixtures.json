@@ -1,0 +1,43 @@
+{
+  "ticket": {
+    "manifest": {
+      "base_model": "google/flan-t5-small",
+      "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "parameters": 76961152,
+      "trainable_parameters": 344064,
+      "steps": 5,
+      "batch_size": 1,
+      "precision": "fp32",
+      "device": "cpu",
+      "elapsed_seconds": 54.01,
+      "rss_start_bytes": 488710144,
+      "rss_peak_bytes": 849457152,
+      "smoke_quality_claim": false
+    },
+    "fresh_process_output": {
+      "input": "Ticket: I cannot reset my password.",
+      "output": "I have a problem with my password."
+    }
+  },
+  "math": {
+    "manifest": {
+      "dataset_sha256": "11209228247e9e420076a3f68a0068c60ddc168d9409367948fedaad8d9acbf1",
+      "base_model": "google/flan-t5-small",
+      "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "parameters": 76961152,
+      "trainable_parameters": 344064,
+      "steps": 5,
+      "batch_size": 1,
+      "precision": "fp32",
+      "device": "cpu",
+      "elapsed_seconds": 5.301,
+      "rss_start_bytes": 467390464,
+      "rss_peak_bytes": 846356480,
+      "smoke_quality_claim": false
+    },
+    "fresh_process_output": {
+      "input": "Give one hint for differentiating exp(3x).",
+      "output": "if you are using a sys keyboard, you can use a keyboard shortcut."
+    }
+  }
+}

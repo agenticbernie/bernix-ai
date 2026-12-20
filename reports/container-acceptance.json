@@ -1,0 +1,32 @@
+{
+  "downloaded_zip_replay": {
+    "input": "Ticket: I need help changing my password.",
+    "output": "Ticket: I need help changing my password."
+  },
+  "lora_B_weights_updated": true,
+  "manifest": {
+    "dataset_sha256": "b2fcb8f016522d4de229122b9bdcb8e42bce97b8941d0d9999d3e045771295e1",
+    "base_model": "google/flan-t5-small",
+    "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "parameters": 76961152,
+    "trainable_parameters": 344064,
+    "training_loss": 7.088760757446289,
+    "steps": 5,
+    "batch_size": 1,
+    "precision": "fp32",
+    "device": "cpu",
+    "elapsed_seconds": 3.734,
+    "rss_start_bytes": 464969728,
+    "rss_peak_bytes": 788336640,
+    "smoke_quality_claim": false,
+    "pipeline_elapsed_seconds": 33.653593122027814,
+    "api_and_child_peak_rss_sampled_bytes": 867655680,
+    "reload_verified": true,
+    "unseen_probe": {
+      "input": "Bernix unseen reload probe: classify a ticket about resetting a password.",
+      "output": "Bernix has a reload probe: classify a ticket about resetting a password."
+    }
+  },
+  "status_max_latency_seconds": 0.06822519697016105,
+  "download_bytes": 1918496
+}

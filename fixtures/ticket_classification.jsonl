@@ -1,0 +1,5 @@
+{"input":"Ticket: I was charged twice for my monthly plan.","output":"billing"}
+{"input":"Ticket: The app crashes whenever I open settings.","output":"technical_support"}
+{"input":"Ticket: Please cancel my account at the end of this month.","output":"account_cancellation"}
+{"input":"Ticket: How do I change the email address on my profile?","output":"account_help"}
+{"input":"Ticket: My refund has not arrived after ten business days.","output":"billing"}

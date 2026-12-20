@@ -1,0 +1,5 @@
+{"input":"Give one hint for finding the derivative of x squared.","output":"Apply the power rule: bring the exponent down and reduce it by one."}
+{"input":"Give one hint for evaluating the limit of sin(x)/x as x approaches zero.","output":"Use the standard trigonometric limit near zero, with x in radians."}
+{"input":"Give one hint for integrating 2x with respect to x.","output":"Increase the power by one, divide by the new power, and add a constant."}
+{"input":"Give one hint for locating stationary points of x cubed minus 3x.","output":"Differentiate the function and solve for where its derivative equals zero."}
+{"input":"Give one hint for differentiating sin(x squared).","output":"Use the chain rule: differentiate the outer sine and multiply by the derivative of x squared."}

@@ -1,0 +1,12 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+mcp>=1.9,<2
+transformers>=4.48,<5
+peft>=0.14,<1
+datasets>=3.2,<5
+accelerate>=1.2,<2
+safetensors>=0.4.5,<1
+psutil>=6,<8
+httpx>=0.28,<1
+torch==2.16.0+cpu
+PyJWT[crypto]>=2.10,<3

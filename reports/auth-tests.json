@@ -1,0 +1,5 @@
+{
+  "kind": "unit tests with local signing keys; not live OAuth provider",
+  "tests": 7,
+  "passed": 7
+}
