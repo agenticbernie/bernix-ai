@@ -1,0 +1,268 @@
+{
+  "split": "dev",
+  "frozen": {
+    "schema_version": 1,
+    "seed": 42,
+    "sha256": {
+      "train.jsonl": "61a4369f5d4cfc3ca4b68ef301d18a4b3713428945cf2413a182789b9d170995",
+      "dev.jsonl": "e7003d3942e2c5d623b51e159e210e47b1ca40bf823ee395b627c11d9ba56424",
+      "test.jsonl": "7cd1d113fd43224dafd4f98147732081446c318c7e5a68a5ce6a5b5e532a6a26",
+      "metadata.json": "e51124d1e4566e895876194afe887938cada85dbbcc7fe9fc4460da847cded00"
+    },
+    "criteria": {
+      "purpose": "exploratory synthetic benchmark; not production accuracy",
+      "prompt_exact": "Write one handoff sentence stating the final owner, next action, and deadline. If no deadline is given, say no deadline specified.\nConversation:\n",
+      "split_counts": {
+        "train": 160,
+        "dev": 40,
+        "test": 40
+      },
+      "scenario_groups_per_split": {
+        "train": 80,
+        "dev": 20,
+        "test": 20
+      },
+      "case_balance": {
+        "plain": "20 train, 5 dev, 5 test scenario groups",
+        "reassigned_owner": "20 train, 5 dev, 5 test scenario groups",
+        "changed_deadline": "20 train, 5 dev, 5 test scenario groups",
+        "no_deadline": "20 train, 5 dev, 5 test scenario groups",
+        "paraphrases_per_group": 2,
+        "template_families": 16
+      },
+      "input_limit": {
+        "maximum_whitespace_words_including_prompt": 75,
+        "tokenizer_audit_required_before_training": true,
+        "rationale": "The generator has no model dependency; verify the pinned FLAN-T5 tokenizer stays within 128 tokens before training."
+      },
+      "rubric": {
+        "fields": [
+          "owner",
+          "action",
+          "deadline"
+        ],
+        "accepted_sentence_regex": "^([A-Za-z]+) will (.+?)(?: by ([^.;]+)|; no deadline specified)\\.$",
+        "field_matching": "The entire output must match accepted_sentence_regex. Compare owner and action after NFC, casefold, and whitespace normalization; deadline must exactly equal the canonical expected date, case-sensitively. When expected is null, only the explicit no-deadline branch is accepted. Do not infer omitted information.",
+        "uncertainty": "If the entire output does not match the canonical pattern, mark all three fields false/uncertain and set deadline_unknown; unrecognized paraphrases are conservatively incorrect. Ambiguous/multiple values are also uncertain.",
+        "all_three": "One prediction receives all_three only when owner, action, and deadline are all correct under the canonical parser.",
+        "invented_deadline": "Count a known invented deadline only when the canonical grammar parses a specific date/time or due date on an expected-null example. A non-parsing output is deadline_unknown and cannot establish that no deadline was invented.",
+        "no_deadline_correctness": "An omitted deadline is not correct; expected-null predictions must match the explicit canonical no-deadline branch.",
+        "unknown_deadline_audit": "Manually inspect every deadline_unknown prediction on expected-null examples for a specific date, time, or asserted due date. Report unknown counts separately; unresolved unknowns block candidate status. Never claim zero hallucinated deadlines from parser counts alone."
+      },
+      "comparison_and_decision": {
+        "base_model": "google/flan-t5-small",
+        "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+        "same_prompt_for_base_and_adapter": true,
+        "deterministic_decode": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 64
+        },
+        "primary_metric": "all_three correct count / 40 locked test examples",
+        "dev_selection": {
+          "sort_order": [
+            "all_three descending",
+            "known_invented_deadline ascending",
+            "uncertain ascending"
+          ],
+          "stable_tie_break": "keep the initial configuration"
+        },
+        "report_also": [
+          "owner correct count",
+          "action correct count",
+          "deadline correct count",
+          "known invented-deadline error count",
+          "deadline_unknown count",
+          "manual audit notes for deadline_unknown expected-null cases",
+          "per-example predictions"
+        ],
+        "minimum_test_examples": 40,
+        "adapter_candidate_requires": [
+          "adapter all_three count is strictly greater than base all_three count on the locked test",
+          "adapter known invented-deadline error count is no greater than base on the locked test",
+          "manually inspect every deadline_unknown prediction on expected-null examples; unresolved cases block candidate status"
+        ],
+        "tie_or_loss_or_small_sample": "Keep the general trainer defaults; do not promote this recipe based on this result.",
+        "test_policy": "Use dev only for the single permitted recipe decision. Do not inspect test for tuning, then keep prompt, labels, rubric, data, and acceptance criteria unchanged through the final comparison."
+      },
+      "initial_training_config": {
+        "steps": 300,
+        "learning_rate": 5e-05,
+        "lora_r": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "q",
+          "v"
+        ],
+        "batch_size": 1,
+        "gradient_accumulation_steps": 1,
+        "device": "cpu",
+        "precision": "fp32",
+        "seed": 42
+      },
+      "one_alternative_if_dev_has_no_gain": {
+        "max_attempts": 1,
+        "condition": "Only after the initial run completes, and only when adapter all_three on dev is not greater than base all_three on dev.",
+        "single_change": "learning_rate",
+        "steps": 300,
+        "learning_rate": 0.0005,
+        "keep_other_initial_config_values": true,
+        "do_not_sweep": true
+      },
+      "synthetic_data_notice": "All conversations are generated by this script; the data do not represent production usage or production accuracy."
+    }
+  },
+  "training_manifest": {
+    "dataset_sha256": "61a4369f5d4cfc3ca4b68ef301d18a4b3713428945cf2413a182789b9d170995",
+    "base_model": "google/flan-t5-small",
+    "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "parameters": 76961152,
+    "trainable_parameters": 344064,
+    "training_loss": 0.3861628881578023,
+    "steps": 300,
+    "batch_size": 1,
+    "precision": "fp32",
+    "device": "cpu",
+    "elapsed_seconds": 133.818,
+    "rss_start_bytes": 469446656,
+    "rss_peak_bytes": 870699008,
+    "smoke_quality_claim": false,
+    "diagnostics": {
+      "labels_and_padding": true,
+      "cpu_fp32": true,
+      "only_lora_trainable": true,
+      "nonzero_finite_adapter_gradient": true,
+      "nonzero_lora_b": true
+    },
+    "learning_rate": 0.0005
+  },
+  "adapter_sha256": "b7847363ab13ebb48ab85422ec48617f2ec018edcd9958709177b75073a5fc7a",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 64,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 0,
+    "bos_token_id": null,
+    "eos_token_id": 1,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": 0,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.6"
+  },
+  "tokens": {
+    "train": {
+      "examples": 160,
+      "max_input_tokens": 98,
+      "max_output_tokens": 18,
+      "inputs_with_unknown_tokens": 0,
+      "input_unknown_token_count": 0,
+      "output_unknown_token_count": 0,
+      "truncated_examples": 0
+    },
+    "dev": {
+      "examples": 40,
+      "max_input_tokens": 94,
+      "max_output_tokens": 17,
+      "inputs_with_unknown_tokens": 0,
+      "input_unknown_token_count": 0,
+      "output_unknown_token_count": 0,
+      "truncated_examples": 0
+    },
+    "test": {
+      "examples": 40,
+      "max_input_tokens": 93,
+      "max_output_tokens": 18,
+      "inputs_with_unknown_tokens": 0,
+      "input_unknown_token_count": 0,
+      "output_unknown_token_count": 0,
+      "truncated_examples": 0
+    }
+  },
+  "reload_exact": true,
+  "versions": {
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "datasets": "4.8.5",
+    "tokenizers": "0.22.2"
+  },
+  "base": {
+    "total": 40,
+    "owner": 3,
+    "action": 0,
+    "deadline": 0,
+    "all_three": 0,
+    "uncertain": 32,
+    "invented_deadline": 0,
+    "deadline_unknown": 32
+  },
+  "adapter": {
+    "total": 40,
+    "owner": 26,
+    "action": 23,
+    "deadline": 19,
+    "all_three": 17,
+    "uncertain": 12,
+    "invented_deadline": 1,
+    "deadline_unknown": 12
+  },
+  "changed_predictions": 40
+}

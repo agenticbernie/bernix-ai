@@ -32,7 +32,8 @@ def read_jsonl(path: str | Path) -> list[dict[str, str]]:
 
 
 def train(
-    dataset_path: str, output_dir: str, max_steps: int = 5, cancelled=lambda: False
+    dataset_path: str, output_dir: str, max_steps: int = 5, cancelled=lambda: False,
+    *, learning_rate: float = 5e-5, diagnostics: bool = False,
 ):
     import torch
     from datasets import Dataset
@@ -90,7 +91,7 @@ def train(
         max_steps=target_steps,
         per_device_train_batch_size=1,
         gradient_accumulation_steps=1,
-        learning_rate=5e-5,
+        learning_rate=learning_rate,
         logging_steps=1,
         eval_strategy="no",
         save_strategy="no",
@@ -102,7 +103,30 @@ def train(
         optim="adamw_torch",
     )
 
+    checks = {}
+    collator = DataCollatorForSeq2Seq(tokenizer=tokenizer, model=model)
+    if diagnostics:
+        short = tokenizer(text_target="Done.")["input_ids"]
+        long = tokenizer(text_target="Morgan will send the revised project brief by Friday.")["input_ids"]
+        features = [dict(input_ids=ds[0]["input_ids"], labels=labels) for labels in (short, long)]
+        batch = collator(features)
+        assert batch["labels"][0, :len(short)].tolist() == short
+        assert (batch["labels"][0, len(short):] == -100).all()
+        assert batch["labels"][1].tolist() == long
+        checks["labels_and_padding"] = True
+        checks["cpu_fp32"] = all(p.device.type == "cpu" and p.dtype == torch.float32 for p in model.parameters())
+        checks["only_lora_trainable"] = all(not p.requires_grad or "lora_" in n for n, p in model.named_parameters())
+        checks["nonzero_finite_adapter_gradient"] = False
+
     class CancelCallback(TrainerCallback):
+        def on_pre_optimizer_step(self, args, state, control, **kwargs):
+            if diagnostics:
+                grads = [p.grad for n, p in model.named_parameters()
+                         if "lora_" in n and p.grad is not None]
+                assert grads and all(torch.isfinite(g).all() for g in grads)
+                checks["nonzero_finite_adapter_gradient"] |= any(g.abs().sum().item() > 0 for g in grads)
+            return control
+
         def on_step_begin(self, args, state, control, **kwargs):
             if cancelled():
                 control.should_training_stop = True
@@ -112,7 +136,7 @@ def train(
         model=model,
         args=args,
         train_dataset=ds,
-        data_collator=DataCollatorForSeq2Seq(tokenizer=tokenizer, model=model),
+        data_collator=collator,
         callbacks=[CancelCallback()],
     )
     result = trainer.train()
@@ -146,5 +170,12 @@ def train(
         "rss_peak_bytes": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * 1024,
         "smoke_quality_claim": False,
     }
+    if diagnostics:
+        checks["nonzero_lora_b"] = any(
+            p.detach().abs().sum().item() > 0 for n, p in model.named_parameters() if "lora_B" in n
+        )
+        assert all(checks.values()), checks
+        manifest["diagnostics"] = checks
+        manifest["learning_rate"] = learning_rate
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return manifest

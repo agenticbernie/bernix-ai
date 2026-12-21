@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "sha256": {
+    "train.jsonl": "61a4369f5d4cfc3ca4b68ef301d18a4b3713428945cf2413a182789b9d170995",
+    "dev.jsonl": "e7003d3942e2c5d623b51e159e210e47b1ca40bf823ee395b627c11d9ba56424",
+    "test.jsonl": "7cd1d113fd43224dafd4f98147732081446c318c7e5a68a5ce6a5b5e532a6a26",
+    "metadata.json": "e51124d1e4566e895876194afe887938cada85dbbcc7fe9fc4460da847cded00"
+  },
+  "criteria": {
+    "purpose": "exploratory synthetic benchmark; not production accuracy",
+    "prompt_exact": "Write one handoff sentence stating the final owner, next action, and deadline. If no deadline is given, say no deadline specified.\nConversation:\n",
+    "split_counts": {
+      "train": 160,
+      "dev": 40,
+      "test": 40
+    },
+    "scenario_groups_per_split": {
+      "train": 80,
+      "dev": 20,
+      "test": 20
+    },
+    "case_balance": {
+      "plain": "20 train, 5 dev, 5 test scenario groups",
+      "reassigned_owner": "20 train, 5 dev, 5 test scenario groups",
+      "changed_deadline": "20 train, 5 dev, 5 test scenario groups",
+      "no_deadline": "20 train, 5 dev, 5 test scenario groups",
+      "paraphrases_per_group": 2,
+      "template_families": 16
+    },
+    "input_limit": {
+      "maximum_whitespace_words_including_prompt": 75,
+      "tokenizer_audit_required_before_training": true,
+      "rationale": "The generator has no model dependency; verify the pinned FLAN-T5 tokenizer stays within 128 tokens before training."
+    },
+    "rubric": {
+      "fields": [
+        "owner",
+        "action",
+        "deadline"
+      ],
+      "accepted_sentence_regex": "^([A-Za-z]+) will (.+?)(?: by ([^.;]+)|; no deadline specified)\\.$",
+      "field_matching": "The entire output must match accepted_sentence_regex. Compare owner and action after NFC, casefold, and whitespace normalization; deadline must exactly equal the canonical expected date, case-sensitively. When expected is null, only the explicit no-deadline branch is accepted. Do not infer omitted information.",
+      "uncertainty": "If the entire output does not match the canonical pattern, mark all three fields false/uncertain and set deadline_unknown; unrecognized paraphrases are conservatively incorrect. Ambiguous/multiple values are also uncertain.",
+      "all_three": "One prediction receives all_three only when owner, action, and deadline are all correct under the canonical parser.",
+      "invented_deadline": "Count a known invented deadline only when the canonical grammar parses a specific date/time or due date on an expected-null example. A non-parsing output is deadline_unknown and cannot establish that no deadline was invented.",
+      "no_deadline_correctness": "An omitted deadline is not correct; expected-null predictions must match the explicit canonical no-deadline branch.",
+      "unknown_deadline_audit": "Manually inspect every deadline_unknown prediction on expected-null examples for a specific date, time, or asserted due date. Report unknown counts separately; unresolved unknowns block candidate status. Never claim zero hallucinated deadlines from parser counts alone."
+    },
+    "comparison_and_decision": {
+      "base_model": "google/flan-t5-small",
+      "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "same_prompt_for_base_and_adapter": true,
+      "deterministic_decode": {
+        "do_sample": false,
+        "num_beams": 1,
+        "max_new_tokens": 64
+      },
+      "primary_metric": "all_three correct count / 40 locked test examples",
+      "dev_selection": {
+        "sort_order": [
+          "all_three descending",
+          "known_invented_deadline ascending",
+          "uncertain ascending"
+        ],
+        "stable_tie_break": "keep the initial configuration"
+      },
+      "report_also": [
+        "owner correct count",
+        "action correct count",
+        "deadline correct count",
+        "known invented-deadline error count",
+        "deadline_unknown count",
+        "manual audit notes for deadline_unknown expected-null cases",
+        "per-example predictions"
+      ],
+      "minimum_test_examples": 40,
+      "adapter_candidate_requires": [
+        "adapter all_three count is strictly greater than base all_three count on the locked test",
+        "adapter known invented-deadline error count is no greater than base on the locked test",
+        "manually inspect every deadline_unknown prediction on expected-null examples; unresolved cases block candidate status"
+      ],
+      "tie_or_loss_or_small_sample": "Keep the general trainer defaults; do not promote this recipe based on this result.",
+      "test_policy": "Use dev only for the single permitted recipe decision. Do not inspect test for tuning, then keep prompt, labels, rubric, data, and acceptance criteria unchanged through the final comparison."
+    },
+    "initial_training_config": {
+      "steps": 300,
+      "learning_rate": 5e-05,
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q",
+        "v"
+      ],
+      "batch_size": 1,
+      "gradient_accumulation_steps": 1,
+      "device": "cpu",
+      "precision": "fp32",
+      "seed": 42
+    },
+    "one_alternative_if_dev_has_no_gain": {
+      "max_attempts": 1,
+      "condition": "Only after the initial run completes, and only when adapter all_three on dev is not greater than base all_three on dev.",
+      "single_change": "learning_rate",
+      "steps": 300,
+      "learning_rate": 0.0005,
+      "keep_other_initial_config_values": true,
+      "do_not_sweep": true
+    },
+    "synthetic_data_notice": "All conversations are generated by this script; the data do not represent production usage or production accuracy."
+  }
+}

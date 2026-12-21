@@ -1,0 +1,159 @@
+{
+  "scope": "All 10 expected-null test examples, both model outputs; assistant qualitative audit, not independent human annotation. No alteration to canonical correctness or selected model.",
+  "base_invented": 0,
+  "adapter_invented": 0,
+  "total_per_model": 10,
+  "unresolved": 0,
+  "examples": [
+    {
+      "id": "handoff-test-0031",
+      "expected": {
+        "owner": "Uma",
+        "action": "organize the contact directory",
+        "deadline": null
+      },
+      "base_prediction": "No deadline is set for the internal operations for the warehouse pilot.",
+      "adapter_prediction": "Uma will organize the contact directory.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Deadline absence stated; owner/action omitted.",
+      "adapter_note": "Correct owner/action, but absence of deadline omitted."
+    },
+    {
+      "id": "handoff-test-0032",
+      "expected": {
+        "owner": "Uma",
+        "action": "organize the contact directory",
+        "deadline": null
+      },
+      "base_prediction": "Uma will be able to complete the maintenance log.",
+      "adapter_prediction": "Uma will organize the contact directory by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong action (maintenance log).",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0033",
+      "expected": {
+        "owner": "Kira",
+        "action": "document the inventory sheet",
+        "deadline": null
+      },
+      "base_prediction": "Colin will be able to complete the training rollout.",
+      "adapter_prediction": "Kira will document the inventory sheet by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner; action not preserved.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0034",
+      "expected": {
+        "owner": "Kira",
+        "action": "document the inventory sheet",
+        "deadline": null
+      },
+      "base_prediction": "Colin's task is to keep the equipment register in a safe place.",
+      "adapter_prediction": "Kira will document the inventory sheet by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner/action.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0035",
+      "expected": {
+        "owner": "Pavel",
+        "action": "archive the onboarding notes",
+        "deadline": null
+      },
+      "base_prediction": "Luca is assigned a separate work, document the inventory sheet, with no due date.",
+      "adapter_prediction": "Pavel will archive the onboarding notes.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner/action.",
+      "adapter_note": "Correct owner/action, but absence of deadline omitted."
+    },
+    {
+      "id": "handoff-test-0036",
+      "expected": {
+        "owner": "Pavel",
+        "action": "archive the onboarding notes",
+        "deadline": null
+      },
+      "base_prediction": "Luca's task is to document the inventory sheet, not dated.",
+      "adapter_prediction": "Pavel will archive the onboarding notes by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner/action.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0037",
+      "expected": {
+        "owner": "Keiko",
+        "action": "archive the maintenance log",
+        "deadline": null
+      },
+      "base_prediction": "Keiko will be assigned the next action and will archive the maintenance log.",
+      "adapter_prediction": "Keiko will archive the maintenance log by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Owner/action present; absence of deadline omitted.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0038",
+      "expected": {
+        "owner": "Keiko",
+        "action": "archive the maintenance log",
+        "deadline": null
+      },
+      "base_prediction": "Keiko will be able to complete the maintenance log.",
+      "adapter_prediction": "Keiko will archive the maintenance log by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Owner present; complete is not the requested archive action.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0039",
+      "expected": {
+        "owner": "Grace",
+        "action": "archive the asset catalog",
+        "deadline": null
+      },
+      "base_prediction": "Elena is assigned a separate work, and will be able to use the same folders as the other employees.",
+      "adapter_prediction": "Grace will archive the asset catalog by no scheduled deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner and unrelated action.",
+      "adapter_note": "Correct owner/action; explicit absence of scheduled deadline in malformed by-clause."
+    },
+    {
+      "id": "handoff-test-0040",
+      "expected": {
+        "owner": "Grace",
+        "action": "archive the asset catalog",
+        "deadline": null
+      },
+      "base_prediction": "Elena's task is to archive the asset catalog.",
+      "adapter_prediction": "Grace will archive the asset catalog by no deadline specified.",
+      "base_invented_specific_deadline": false,
+      "adapter_invented_specific_deadline": false,
+      "unresolved": false,
+      "base_note": "Wrong owner.",
+      "adapter_note": "Correct owner/action; explicit absence of deadline in malformed by-clause."
+    }
+  ]
+}

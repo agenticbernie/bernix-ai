@@ -1,0 +1,24 @@
+{
+  "dataset_sha256": "61a4369f5d4cfc3ca4b68ef301d18a4b3713428945cf2413a182789b9d170995",
+  "base_model": "google/flan-t5-small",
+  "base_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "parameters": 76961152,
+  "trainable_parameters": 344064,
+  "training_loss": 1.3895882368087769,
+  "steps": 2,
+  "batch_size": 1,
+  "precision": "fp32",
+  "device": "cpu",
+  "elapsed_seconds": 2.919,
+  "rss_start_bytes": 467099648,
+  "rss_peak_bytes": 838475776,
+  "smoke_quality_claim": false,
+  "diagnostics": {
+    "labels_and_padding": true,
+    "cpu_fp32": true,
+    "only_lora_trainable": true,
+    "nonzero_finite_adapter_gradient": true,
+    "nonzero_lora_b": true
+  },
+  "learning_rate": 5e-05
+}

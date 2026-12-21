@@ -58,3 +58,66 @@ python3 -m unittest tests.test_argument_recipe -v
 ```
 
 Use fresh output directories; weights must already be cached. Run the two-step smoke in the recipe first. See [measured recipe results](reports/VI_ARGUMENT_RESULTS.md), including invalid outputs and Vietnamese vocabulary limitations; a completed training job is not evidence that the adapter improves on the base.
+
+## English work-handoff experiment (offline, opt-in)
+
+[Dataset and frozen protocol](recipes/handoff/README.md): 160 train / 40 dev / 40 locked test synthetic English conversations, separated by scenario group **and template family**. The target is one sentence preserving final owner, next action and deadline, including reassignment, deadline changes and no deadline. Structured gold fields are separate from the general `input`/`output` JSONL. This recipe does not redefine Bernix or change MCP defaults.
+
+From a clean checkout, install the pinned dependencies using the Run section above. The experiment uses the existing pinned public model cache, with telemetry/network disabled. If the cache is empty, provision only the pinned public model once:
+
+```bash
+.venv/bin/python -c 'from huggingface_hub import snapshot_download; from bernix.config import MODEL_ID, MODEL_REVISION; snapshot_download(MODEL_ID, revision=MODEL_REVISION, allow_patterns=["config.json", "generation_config.json", "model.safetensors", "tokenizer*", "spiece.model", "special_tokens_map.json"])'
+.venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v
+.venv/bin/python -m bernix.handoff_recipe validate --tokenizer
+```
+
+Model-free validation is also available with `python3 -m bernix.handoff_recipe validate` and `python3 -m unittest tests.test_handoff_recipe -v`. Never regenerate the frozen corpus after viewing evaluation results.
+
+### Reproduce the capped local workload
+
+Build locally if the image is not already present; nothing is pushed. Use a **fresh** output name for every workload:
+
+```bash
+docker build -t bernix-ai:handoff-local .
+mkdir -p var
+docker run --rm --network none --cpus 1.25 --memory 4g --memory-swap 4g \
+  --user "$(id -u):$(id -g)" \
+  --mount "type=bind,src=$PWD,dst=/app,readonly" \
+  --mount "type=bind,src=$PWD/var,dst=/app/var" \
+  --mount "type=bind,src=$HOME/.cache/huggingface,dst=/data/huggingface,readonly" \
+  bernix-ai:handoff-local python scripts/run_handoff_experiment.py \
+  --output var/handoff-new-run
+```
+
+The runner executes unit tests, tokenizer validation, two-step smoke, fresh-process reload with exact adapter-tensor checks, 300 steps with existing q/v `r=8` and `5e-5`, then dev comparison. **Only if dev does not improve**, it tries one change (`5e-4`, same 300 steps). It records the dev selection before opening test once. Legacy HTTP/MCP and recovery acceptance tests run in an isolated directory, without overwriting old reports or user data. `workload.json` records actual commands, wall times and cgroup limits/peak memory; logs and weights stay under ignored `var/`.
+
+Individual commands (each output directory must be new):
+
+```bash
+.venv/bin/python -m bernix.handoff_recipe train --steps 2 --output var/handoff-smoke
+.venv/bin/python -m bernix.handoff_recipe compare --split smoke \
+  --adapter var/handoff-smoke/adapter --output var/handoff-smoke-reload
+.venv/bin/python -m bernix.handoff_recipe train --steps 300 --output var/handoff-initial
+.venv/bin/python -m bernix.handoff_recipe compare --split dev \
+  --adapter var/handoff-initial/adapter --output var/handoff-initial-dev
+.venv/bin/python -m bernix.handoff_recipe select \
+  --comparisons var/handoff-initial-dev --output var/handoff-selection.json
+.venv/bin/python -m bernix.handoff_recipe compare --split test \
+  --adapter var/handoff-initial/adapter --selection var/handoff-selection.json \
+  --output var/handoff-final-test
+```
+
+The individual commands alone do not enforce a machine-wide resource quota; use the container for that. `select` accepts the second dev result only after no initial improvement and checks the preregistered configurations. Test comparison requires the selected adapter hash and creates an exclusive `test-opened.json` beside the selection. This is an accidental-reuse guard, not a tamper-proof benchmark service.
+
+The rubric is deliberately conservative: unrecognized sentence forms are retained as **uncertain/incorrect**, with deadline status unknown, not assumed hallucination-free. It can undercount semantically correct paraphrases and reward learned formatting; inspect raw predictions before claiming usefulness. No production-accuracy claim or automatic default promotion is made. See [measured handoff results and limitations](reports/HANDOFF_RESULTS.md).
+
+Measured outcome: the dev-selected adapter reached **14/40 vs 0/40** canonical all-three-correct test sentences, but remains **not recommended as a default or real-use candidate**. The report preserves an initial scoring bug (incorrectly calling “by no deadline specified” a hallucinated date), corrected metrics, and an audit of all no-deadline cases. Actual invented specific dates in those ten cases: **0/10 for both models**. Do not interpret the original parser's eight false-positive flags as real hallucinations.
+
+To audit saved predictions after an implementation correction without retraining, reselecting or rerunning test inference, use a new output directory:
+
+```bash
+python3 -m bernix.handoff_recipe rescore \
+  --comparison var/handoff-evaluation/test --output var/handoff-rescore-new
+```
+
+This preserves the original evidence, checks alignment with every locked example, and records source hashes. It does not authorize changing the frozen rubric or tuning on test.

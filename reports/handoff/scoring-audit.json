@@ -1,0 +1,43 @@
+{
+  "initial-dev": {
+    "raw_predictions_unchanged": true,
+    "all_canonical_field_scores_unchanged": true
+  },
+  "alternative-dev": {
+    "raw_predictions_unchanged": true,
+    "all_canonical_field_scores_unchanged": true
+  },
+  "test": {
+    "raw_predictions_unchanged": true,
+    "all_canonical_field_scores_unchanged": true
+  },
+  "posthoc_diagnostics_not_selection": {
+    "both_paraphrases_correct": {
+      "base": 0,
+      "adapter": 0
+    },
+    "groups": 20,
+    "by_case": {
+      "plain": {
+        "total": 10,
+        "base": 0,
+        "adapter": 5
+      },
+      "reassigned": {
+        "total": 10,
+        "base": 0,
+        "adapter": 4
+      },
+      "deadline_changed": {
+        "total": 10,
+        "base": 0,
+        "adapter": 5
+      },
+      "no_deadline": {
+        "total": 10,
+        "base": 0,
+        "adapter": 0
+      }
+    }
+  }
+}

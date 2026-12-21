@@ -1,0 +1,53 @@
+{
+  "commands": [
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    [
+      "recipes/handoff/generate.py",
+      "--check"
+    ],
+    [
+      "-m",
+      "bernix.handoff_recipe",
+      "rescore",
+      "--comparison",
+      "var/handoff-evaluation/initial-dev",
+      "--output",
+      "var/handoff-scoring-correction/initial-dev"
+    ],
+    [
+      "-m",
+      "bernix.handoff_recipe",
+      "rescore",
+      "--comparison",
+      "var/handoff-evaluation/alternative-dev",
+      "--output",
+      "var/handoff-scoring-correction/alternative-dev"
+    ],
+    [
+      "-m",
+      "bernix.handoff_recipe",
+      "rescore",
+      "--comparison",
+      "var/handoff-evaluation/test",
+      "--output",
+      "var/handoff-scoring-correction/test"
+    ]
+  ],
+  "elapsed_seconds": 3.7526311660003557,
+  "cgroup": {
+    "memory.max": "4294967296",
+    "memory.peak": "76046336",
+    "memory.swap.max": "0",
+    "cpu.max": "125000 100000",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0"
+  }
+}

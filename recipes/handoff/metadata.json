@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "handoff-train-0001",
+    "split": "train",
+    "row": 0,
+    "group_id": "handoff-train-plain-16",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Olivia",
+      "action": "review the demo script",
+      "deadline": "Tuesday, January 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0002",
+    "split": "train",
+    "row": 1,
+    "group_id": "handoff-train-plain-16",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Olivia",
+      "action": "review the demo script",
+      "deadline": "Tuesday, January 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0003",
+    "split": "train",
+    "row": 2,
+    "group_id": "handoff-train-plain-20",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Quinn",
+      "action": "publish the training guide",
+      "deadline": "Monday, March 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0004",
+    "split": "train",
+    "row": 3,
+    "group_id": "handoff-train-plain-20",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Quinn",
+      "action": "publish the training guide",
+      "deadline": "Monday, March 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0005",
+    "split": "train",
+    "row": 4,
+    "group_id": "handoff-train-plain-02",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "draft the landing page",
+      "deadline": "Thursday, February 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0006",
+    "split": "train",
+    "row": 5,
+    "group_id": "handoff-train-plain-02",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "draft the landing page",
+      "deadline": "Thursday, February 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0007",
+    "split": "train",
+    "row": 6,
+    "group_id": "handoff-train-plain-11",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Xander",
+      "action": "draft the customer email",
+      "deadline": "Sunday, April 19, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0008",
+    "split": "train",
+    "row": 7,
+    "group_id": "handoff-train-plain-11",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Xander",
+      "action": "draft the customer email",
+      "deadline": "Sunday, April 19, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0009",
+    "split": "train",
+    "row": 8,
+    "group_id": "handoff-train-plain-13",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Victor",
+      "action": "review the product FAQ",
+      "deadline": "Friday, March 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0010",
+    "split": "train",
+    "row": 9,
+    "group_id": "handoff-train-plain-13",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Victor",
+      "action": "review the product FAQ",
+      "deadline": "Friday, March 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0011",
+    "split": "train",
+    "row": 10,
+    "group_id": "handoff-train-plain-08",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Victor",
+      "action": "publish the feedback report",
+      "deadline": "Saturday, March 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0012",
+    "split": "train",
+    "row": 11,
+    "group_id": "handoff-train-plain-08",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Victor",
+      "action": "publish the feedback report",
+      "deadline": "Saturday, March 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0013",
+    "split": "train",
+    "row": 12,
+    "group_id": "handoff-train-plain-14",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Maya",
+      "action": "review the release notes",
+      "deadline": "Saturday, February 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0014",
+    "split": "train",
+    "row": 13,
+    "group_id": "handoff-train-plain-14",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Maya",
+      "action": "review the release notes",
+      "deadline": "Saturday, February 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0015",
+    "split": "train",
+    "row": 14,
+    "group_id": "handoff-train-plain-12",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Jack",
+      "action": "publish the customer email",
+      "deadline": "Tuesday, March 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0016",
+    "split": "train",
+    "row": 15,
+    "group_id": "handoff-train-plain-12",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Jack",
+      "action": "publish the customer email",
+      "deadline": "Tuesday, March 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0017",
+    "split": "train",
+    "row": 16,
+    "group_id": "handoff-train-plain-07",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "review the landing page",
+      "deadline": "Tuesday, April 7, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0018",
+    "split": "train",
+    "row": 17,
+    "group_id": "handoff-train-plain-07",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "review the landing page",
+      "deadline": "Tuesday, April 7, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0019",
+    "split": "train",
+    "row": 18,
+    "group_id": "handoff-train-plain-17",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Finn",
+      "action": "review the launch banner",
+      "deadline": "Saturday, April 11, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0020",
+    "split": "train",
+    "row": 19,
+    "group_id": "handoff-train-plain-17",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Finn",
+      "action": "review the launch banner",
+      "deadline": "Saturday, April 11, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0021",
+    "split": "train",
+    "row": 20,
+    "group_id": "handoff-train-plain-15",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Ben",
+      "action": "draft the rollout checklist",
+      "deadline": "Tuesday, February 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0022",
+    "split": "train",
+    "row": 21,
+    "group_id": "handoff-train-plain-15",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Ben",
+      "action": "draft the rollout checklist",
+      "deadline": "Tuesday, February 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0023",
+    "split": "train",
+    "row": 22,
+    "group_id": "handoff-train-plain-10",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Sam",
+      "action": "publish the product FAQ",
+      "deadline": "Wednesday, April 15, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0024",
+    "split": "train",
+    "row": 23,
+    "group_id": "handoff-train-plain-10",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Sam",
+      "action": "publish the product FAQ",
+      "deadline": "Wednesday, April 15, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0025",
+    "split": "train",
+    "row": 24,
+    "group_id": "handoff-train-plain-06",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Dev",
+      "action": "draft the demo script",
+      "deadline": "Friday, April 3, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0026",
+    "split": "train",
+    "row": 25,
+    "group_id": "handoff-train-plain-06",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Dev",
+      "action": "draft the demo script",
+      "deadline": "Friday, April 3, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0027",
+    "split": "train",
+    "row": 26,
+    "group_id": "handoff-train-plain-19",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Grace",
+      "action": "review the rollout checklist",
+      "deadline": "Sunday, March 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0028",
+    "split": "train",
+    "row": 27,
+    "group_id": "handoff-train-plain-19",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Grace",
+      "action": "review the rollout checklist",
+      "deadline": "Sunday, March 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0029",
+    "split": "train",
+    "row": 28,
+    "group_id": "handoff-train-plain-09",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Chloe",
+      "action": "review the status summary",
+      "deadline": "Monday, April 27, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0030",
+    "split": "train",
+    "row": 29,
+    "group_id": "handoff-train-plain-09",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Chloe",
+      "action": "review the status summary",
+      "deadline": "Monday, April 27, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0031",
+    "split": "train",
+    "row": 30,
+    "group_id": "handoff-train-plain-05",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Finn",
+      "action": "publish the launch banner",
+      "deadline": "Wednesday, January 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0032",
+    "split": "train",
+    "row": 31,
+    "group_id": "handoff-train-plain-05",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Finn",
+      "action": "publish the launch banner",
+      "deadline": "Wednesday, January 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0033",
+    "split": "train",
+    "row": 32,
+    "group_id": "handoff-train-plain-03",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Finn",
+      "action": "draft the status summary",
+      "deadline": "Wednesday, March 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0034",
+    "split": "train",
+    "row": 33,
+    "group_id": "handoff-train-plain-03",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Finn",
+      "action": "draft the status summary",
+      "deadline": "Wednesday, March 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0035",
+    "split": "train",
+    "row": 34,
+    "group_id": "handoff-train-plain-04",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "draft the training guide",
+      "deadline": "Friday, January 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0036",
+    "split": "train",
+    "row": 35,
+    "group_id": "handoff-train-plain-04",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "draft the training guide",
+      "deadline": "Friday, January 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0037",
+    "split": "train",
+    "row": 36,
+    "group_id": "handoff-train-plain-01",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "draft the release notes",
+      "deadline": "Monday, January 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0038",
+    "split": "train",
+    "row": 37,
+    "group_id": "handoff-train-plain-01",
+    "template_family": "train_plain_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "draft the release notes",
+      "deadline": "Monday, January 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0039",
+    "split": "train",
+    "row": 38,
+    "group_id": "handoff-train-plain-18",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Ben",
+      "action": "review the customer email",
+      "deadline": "Thursday, January 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0040",
+    "split": "train",
+    "row": 39,
+    "group_id": "handoff-train-plain-18",
+    "template_family": "train_plain_b",
+    "expected": {
+      "owner": "Ben",
+      "action": "review the customer email",
+      "deadline": "Thursday, January 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0001",
+    "split": "dev",
+    "row": 0,
+    "group_id": "handoff-dev-plain-04",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Kira",
+      "action": "draft the launch banner",
+      "deadline": "Monday, March 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0002",
+    "split": "dev",
+    "row": 1,
+    "group_id": "handoff-dev-plain-04",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Kira",
+      "action": "draft the launch banner",
+      "deadline": "Monday, March 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0003",
+    "split": "dev",
+    "row": 2,
+    "group_id": "handoff-dev-plain-03",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Wren",
+      "action": "publish the release notes",
+      "deadline": "Thursday, March 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0004",
+    "split": "dev",
+    "row": 3,
+    "group_id": "handoff-dev-plain-03",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Wren",
+      "action": "publish the release notes",
+      "deadline": "Thursday, March 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0005",
+    "split": "dev",
+    "row": 4,
+    "group_id": "handoff-dev-plain-05",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Gabe",
+      "action": "publish the status summary",
+      "deadline": "Friday, February 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0006",
+    "split": "dev",
+    "row": 5,
+    "group_id": "handoff-dev-plain-05",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Gabe",
+      "action": "publish the status summary",
+      "deadline": "Friday, February 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0007",
+    "split": "dev",
+    "row": 6,
+    "group_id": "handoff-dev-plain-01",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Brooke",
+      "action": "draft the product FAQ",
+      "deadline": "Sunday, January 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0008",
+    "split": "dev",
+    "row": 7,
+    "group_id": "handoff-dev-plain-01",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Brooke",
+      "action": "draft the product FAQ",
+      "deadline": "Sunday, January 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0009",
+    "split": "dev",
+    "row": 8,
+    "group_id": "handoff-dev-plain-02",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Aiden",
+      "action": "review the training guide",
+      "deadline": "Wednesday, February 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0010",
+    "split": "dev",
+    "row": 9,
+    "group_id": "handoff-dev-plain-02",
+    "template_family": "dev_plain",
+    "expected": {
+      "owner": "Aiden",
+      "action": "review the training guide",
+      "deadline": "Wednesday, February 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0001",
+    "split": "test",
+    "row": 0,
+    "group_id": "handoff-test-plain-04",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Noah",
+      "action": "review the feedback report",
+      "deadline": "Monday, February 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0002",
+    "split": "test",
+    "row": 1,
+    "group_id": "handoff-test-plain-04",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Noah",
+      "action": "review the feedback report",
+      "deadline": "Monday, February 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0003",
+    "split": "test",
+    "row": 2,
+    "group_id": "handoff-test-plain-03",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Sam",
+      "action": "publish the rollout checklist",
+      "deadline": "Friday, May 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0004",
+    "split": "test",
+    "row": 3,
+    "group_id": "handoff-test-plain-03",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Sam",
+      "action": "publish the rollout checklist",
+      "deadline": "Friday, May 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0005",
+    "split": "test",
+    "row": 4,
+    "group_id": "handoff-test-plain-01",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Colin",
+      "action": "publish the demo script",
+      "deadline": "Sunday, February 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0006",
+    "split": "test",
+    "row": 5,
+    "group_id": "handoff-test-plain-01",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Colin",
+      "action": "publish the demo script",
+      "deadline": "Sunday, February 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0007",
+    "split": "test",
+    "row": 6,
+    "group_id": "handoff-test-plain-02",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Grace",
+      "action": "publish the landing page",
+      "deadline": "Saturday, January 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0008",
+    "split": "test",
+    "row": 7,
+    "group_id": "handoff-test-plain-02",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Grace",
+      "action": "publish the landing page",
+      "deadline": "Saturday, January 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0009",
+    "split": "test",
+    "row": 8,
+    "group_id": "handoff-test-plain-05",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Maya",
+      "action": "draft the feedback report",
+      "deadline": "Thursday, April 23, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0010",
+    "split": "test",
+    "row": 9,
+    "group_id": "handoff-test-plain-05",
+    "template_family": "test_plain",
+    "expected": {
+      "owner": "Maya",
+      "action": "draft the feedback report",
+      "deadline": "Thursday, April 23, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0041",
+    "split": "train",
+    "row": 40,
+    "group_id": "handoff-train-reassigned-09",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Olivia",
+      "action": "test the recovery runbook",
+      "deadline": "Sunday, May 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0042",
+    "split": "train",
+    "row": 41,
+    "group_id": "handoff-train-reassigned-09",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Olivia",
+      "action": "test the recovery runbook",
+      "deadline": "Sunday, May 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0043",
+    "split": "train",
+    "row": 42,
+    "group_id": "handoff-train-reassigned-10",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Olivia",
+      "action": "verify the backup job",
+      "deadline": "Wednesday, April 15, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0044",
+    "split": "train",
+    "row": 43,
+    "group_id": "handoff-train-reassigned-10",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Olivia",
+      "action": "verify the backup job",
+      "deadline": "Wednesday, April 15, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0045",
+    "split": "train",
+    "row": 44,
+    "group_id": "handoff-train-reassigned-17",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Kira",
+      "action": "test the incident timeline",
+      "deadline": "Sunday, August 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0046",
+    "split": "train",
+    "row": 45,
+    "group_id": "handoff-train-reassigned-17",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Kira",
+      "action": "test the incident timeline",
+      "deadline": "Sunday, August 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0047",
+    "split": "train",
+    "row": 46,
+    "group_id": "handoff-train-reassigned-08",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Imani",
+      "action": "update the recovery runbook",
+      "deadline": "Wednesday, August 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0048",
+    "split": "train",
+    "row": 47,
+    "group_id": "handoff-train-reassigned-08",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Imani",
+      "action": "update the recovery runbook",
+      "deadline": "Wednesday, August 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0049",
+    "split": "train",
+    "row": 48,
+    "group_id": "handoff-train-reassigned-19",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Brooke",
+      "action": "test the access list",
+      "deadline": "Friday, May 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0050",
+    "split": "train",
+    "row": 49,
+    "group_id": "handoff-train-reassigned-19",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Brooke",
+      "action": "test the access list",
+      "deadline": "Friday, May 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0051",
+    "split": "train",
+    "row": 50,
+    "group_id": "handoff-train-reassigned-18",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "update the support queue",
+      "deadline": "Wednesday, June 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0052",
+    "split": "train",
+    "row": 51,
+    "group_id": "handoff-train-reassigned-18",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "update the support queue",
+      "deadline": "Wednesday, June 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0053",
+    "split": "train",
+    "row": 52,
+    "group_id": "handoff-train-reassigned-12",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Rosa",
+      "action": "update the import process",
+      "deadline": "Sunday, June 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0054",
+    "split": "train",
+    "row": 53,
+    "group_id": "handoff-train-reassigned-12",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Rosa",
+      "action": "update the import process",
+      "deadline": "Sunday, June 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0055",
+    "split": "train",
+    "row": 54,
+    "group_id": "handoff-train-reassigned-02",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Brooke",
+      "action": "test the login flow",
+      "deadline": "Wednesday, May 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0056",
+    "split": "train",
+    "row": 55,
+    "group_id": "handoff-train-reassigned-02",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Brooke",
+      "action": "test the login flow",
+      "deadline": "Wednesday, May 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0057",
+    "split": "train",
+    "row": 56,
+    "group_id": "handoff-train-reassigned-03",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Noah",
+      "action": "update the permissions matrix",
+      "deadline": "Thursday, April 23, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0058",
+    "split": "train",
+    "row": 57,
+    "group_id": "handoff-train-reassigned-03",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Noah",
+      "action": "update the permissions matrix",
+      "deadline": "Thursday, April 23, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0059",
+    "split": "train",
+    "row": 58,
+    "group_id": "handoff-train-reassigned-05",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Nia",
+      "action": "test the backup job",
+      "deadline": "Saturday, July 4, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0060",
+    "split": "train",
+    "row": 59,
+    "group_id": "handoff-train-reassigned-05",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Nia",
+      "action": "test the backup job",
+      "deadline": "Saturday, July 4, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0061",
+    "split": "train",
+    "row": 60,
+    "group_id": "handoff-train-reassigned-04",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Xander",
+      "action": "verify the access list",
+      "deadline": "Wednesday, July 8, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0062",
+    "split": "train",
+    "row": 61,
+    "group_id": "handoff-train-reassigned-04",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Xander",
+      "action": "verify the access list",
+      "deadline": "Wednesday, July 8, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0063",
+    "split": "train",
+    "row": 62,
+    "group_id": "handoff-train-reassigned-16",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Hugo",
+      "action": "test the support queue",
+      "deadline": "Monday, July 20, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0064",
+    "split": "train",
+    "row": 63,
+    "group_id": "handoff-train-reassigned-16",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Hugo",
+      "action": "test the support queue",
+      "deadline": "Monday, July 20, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0065",
+    "split": "train",
+    "row": 64,
+    "group_id": "handoff-train-reassigned-15",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Zane",
+      "action": "update the access list",
+      "deadline": "Sunday, April 19, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0066",
+    "split": "train",
+    "row": 65,
+    "group_id": "handoff-train-reassigned-15",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Zane",
+      "action": "update the access list",
+      "deadline": "Sunday, April 19, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0067",
+    "split": "train",
+    "row": 66,
+    "group_id": "handoff-train-reassigned-07",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Dev",
+      "action": "verify the support queue",
+      "deadline": "Friday, May 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0068",
+    "split": "train",
+    "row": 67,
+    "group_id": "handoff-train-reassigned-07",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Dev",
+      "action": "verify the support queue",
+      "deadline": "Friday, May 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0069",
+    "split": "train",
+    "row": 68,
+    "group_id": "handoff-train-reassigned-13",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Keiko",
+      "action": "verify the API credentials",
+      "deadline": "Tuesday, July 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0070",
+    "split": "train",
+    "row": 69,
+    "group_id": "handoff-train-reassigned-13",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Keiko",
+      "action": "verify the API credentials",
+      "deadline": "Tuesday, July 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0071",
+    "split": "train",
+    "row": 70,
+    "group_id": "handoff-train-reassigned-11",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "verify the import process",
+      "deadline": "Tuesday, May 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0072",
+    "split": "train",
+    "row": 71,
+    "group_id": "handoff-train-reassigned-11",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "verify the import process",
+      "deadline": "Tuesday, May 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0073",
+    "split": "train",
+    "row": 72,
+    "group_id": "handoff-train-reassigned-20",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Yara",
+      "action": "test the permissions matrix",
+      "deadline": "Tuesday, June 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0074",
+    "split": "train",
+    "row": 73,
+    "group_id": "handoff-train-reassigned-20",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Yara",
+      "action": "test the permissions matrix",
+      "deadline": "Tuesday, June 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0075",
+    "split": "train",
+    "row": 74,
+    "group_id": "handoff-train-reassigned-01",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "update the backup job",
+      "deadline": "Monday, May 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0076",
+    "split": "train",
+    "row": 75,
+    "group_id": "handoff-train-reassigned-01",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "update the backup job",
+      "deadline": "Monday, May 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0077",
+    "split": "train",
+    "row": 76,
+    "group_id": "handoff-train-reassigned-14",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Noah",
+      "action": "test the alert settings",
+      "deadline": "Monday, April 27, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0078",
+    "split": "train",
+    "row": 77,
+    "group_id": "handoff-train-reassigned-14",
+    "template_family": "train_reassigned_b",
+    "expected": {
+      "owner": "Noah",
+      "action": "test the alert settings",
+      "deadline": "Monday, April 27, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0079",
+    "split": "train",
+    "row": 78,
+    "group_id": "handoff-train-reassigned-06",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Gabe",
+      "action": "verify the recovery runbook",
+      "deadline": "Friday, June 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0080",
+    "split": "train",
+    "row": 79,
+    "group_id": "handoff-train-reassigned-06",
+    "template_family": "train_reassigned_a",
+    "expected": {
+      "owner": "Gabe",
+      "action": "verify the recovery runbook",
+      "deadline": "Friday, June 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0011",
+    "split": "dev",
+    "row": 10,
+    "group_id": "handoff-dev-reassigned-02",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Pavel",
+      "action": "test the import process",
+      "deadline": "Friday, July 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0012",
+    "split": "dev",
+    "row": 11,
+    "group_id": "handoff-dev-reassigned-02",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Pavel",
+      "action": "test the import process",
+      "deadline": "Friday, July 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0013",
+    "split": "dev",
+    "row": 12,
+    "group_id": "handoff-dev-reassigned-04",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Uma",
+      "action": "update the alert settings",
+      "deadline": "Thursday, July 16, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0014",
+    "split": "dev",
+    "row": 13,
+    "group_id": "handoff-dev-reassigned-04",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Uma",
+      "action": "update the alert settings",
+      "deadline": "Thursday, July 16, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0015",
+    "split": "dev",
+    "row": 14,
+    "group_id": "handoff-dev-reassigned-01",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Farah",
+      "action": "verify the incident timeline",
+      "deadline": "Thursday, May 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0016",
+    "split": "dev",
+    "row": 15,
+    "group_id": "handoff-dev-reassigned-01",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Farah",
+      "action": "verify the incident timeline",
+      "deadline": "Thursday, May 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0017",
+    "split": "dev",
+    "row": 16,
+    "group_id": "handoff-dev-reassigned-05",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Dev",
+      "action": "verify the login flow",
+      "deadline": "Monday, June 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0018",
+    "split": "dev",
+    "row": 17,
+    "group_id": "handoff-dev-reassigned-05",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Dev",
+      "action": "verify the login flow",
+      "deadline": "Monday, June 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0019",
+    "split": "dev",
+    "row": 18,
+    "group_id": "handoff-dev-reassigned-03",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Hana",
+      "action": "verify the permissions matrix",
+      "deadline": "Sunday, July 12, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0020",
+    "split": "dev",
+    "row": 19,
+    "group_id": "handoff-dev-reassigned-03",
+    "template_family": "dev_reassigned",
+    "expected": {
+      "owner": "Hana",
+      "action": "verify the permissions matrix",
+      "deadline": "Sunday, July 12, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0011",
+    "split": "test",
+    "row": 10,
+    "group_id": "handoff-test-reassigned-05",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Sam",
+      "action": "test the API credentials",
+      "deadline": "Thursday, June 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0012",
+    "split": "test",
+    "row": 11,
+    "group_id": "handoff-test-reassigned-05",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Sam",
+      "action": "test the API credentials",
+      "deadline": "Thursday, June 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0013",
+    "split": "test",
+    "row": 12,
+    "group_id": "handoff-test-reassigned-03",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Grace",
+      "action": "update the incident timeline",
+      "deadline": "Tuesday, June 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0014",
+    "split": "test",
+    "row": 13,
+    "group_id": "handoff-test-reassigned-03",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Grace",
+      "action": "update the incident timeline",
+      "deadline": "Tuesday, June 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0015",
+    "split": "test",
+    "row": 14,
+    "group_id": "handoff-test-reassigned-04",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Farah",
+      "action": "update the login flow",
+      "deadline": "Saturday, August 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0016",
+    "split": "test",
+    "row": 15,
+    "group_id": "handoff-test-reassigned-04",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Farah",
+      "action": "update the login flow",
+      "deadline": "Saturday, August 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0017",
+    "split": "test",
+    "row": 16,
+    "group_id": "handoff-test-reassigned-02",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Hana",
+      "action": "verify the alert settings",
+      "deadline": "Saturday, June 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0018",
+    "split": "test",
+    "row": 17,
+    "group_id": "handoff-test-reassigned-02",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Hana",
+      "action": "verify the alert settings",
+      "deadline": "Saturday, June 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0019",
+    "split": "test",
+    "row": 18,
+    "group_id": "handoff-test-reassigned-01",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Isaac",
+      "action": "update the API credentials",
+      "deadline": "Saturday, May 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0020",
+    "split": "test",
+    "row": 19,
+    "group_id": "handoff-test-reassigned-01",
+    "template_family": "test_reassigned",
+    "expected": {
+      "owner": "Isaac",
+      "action": "update the API credentials",
+      "deadline": "Saturday, May 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0081",
+    "split": "train",
+    "row": 80,
+    "group_id": "handoff-train-deadline_changed-04",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Yara",
+      "action": "submit the evidence bundle",
+      "deadline": "Tuesday, November 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0082",
+    "split": "train",
+    "row": 81,
+    "group_id": "handoff-train-deadline_changed-04",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Yara",
+      "action": "submit the evidence bundle",
+      "deadline": "Tuesday, November 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0083",
+    "split": "train",
+    "row": 82,
+    "group_id": "handoff-train-deadline_changed-10",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Isaac",
+      "action": "prepare the purchase order",
+      "deadline": "Saturday, October 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0084",
+    "split": "train",
+    "row": 83,
+    "group_id": "handoff-train-deadline_changed-10",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Isaac",
+      "action": "prepare the purchase order",
+      "deadline": "Saturday, October 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0085",
+    "split": "train",
+    "row": 84,
+    "group_id": "handoff-train-deadline_changed-17",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Brooke",
+      "action": "prepare the audit packet",
+      "deadline": "Sunday, October 4, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0086",
+    "split": "train",
+    "row": 85,
+    "group_id": "handoff-train-deadline_changed-17",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Brooke",
+      "action": "prepare the audit packet",
+      "deadline": "Sunday, October 4, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0087",
+    "split": "train",
+    "row": 86,
+    "group_id": "handoff-train-deadline_changed-07",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "prepare the evidence bundle",
+      "deadline": "Thursday, October 8, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0088",
+    "split": "train",
+    "row": 87,
+    "group_id": "handoff-train-deadline_changed-07",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Rosa",
+      "action": "prepare the evidence bundle",
+      "deadline": "Thursday, October 8, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0089",
+    "split": "train",
+    "row": 88,
+    "group_id": "handoff-train-deadline_changed-15",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Colin",
+      "action": "reconcile the tax summary",
+      "deadline": "Friday, October 16, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0090",
+    "split": "train",
+    "row": 89,
+    "group_id": "handoff-train-deadline_changed-15",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Colin",
+      "action": "reconcile the tax summary",
+      "deadline": "Friday, October 16, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0091",
+    "split": "train",
+    "row": 90,
+    "group_id": "handoff-train-deadline_changed-08",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the compliance export",
+      "deadline": "Friday, August 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0092",
+    "split": "train",
+    "row": 91,
+    "group_id": "handoff-train-deadline_changed-08",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the compliance export",
+      "deadline": "Friday, August 21, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0093",
+    "split": "train",
+    "row": 92,
+    "group_id": "handoff-train-deadline_changed-16",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Chloe",
+      "action": "prepare the tax summary",
+      "deadline": "Tuesday, July 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0094",
+    "split": "train",
+    "row": 93,
+    "group_id": "handoff-train-deadline_changed-16",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Chloe",
+      "action": "prepare the tax summary",
+      "deadline": "Tuesday, July 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0095",
+    "split": "train",
+    "row": 94,
+    "group_id": "handoff-train-deadline_changed-19",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Keiko",
+      "action": "prepare the payment report",
+      "deadline": "Monday, August 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0096",
+    "split": "train",
+    "row": 95,
+    "group_id": "handoff-train-deadline_changed-19",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Keiko",
+      "action": "prepare the payment report",
+      "deadline": "Monday, August 17, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0097",
+    "split": "train",
+    "row": 96,
+    "group_id": "handoff-train-deadline_changed-05",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the budget forecast",
+      "deadline": "Monday, October 12, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0098",
+    "split": "train",
+    "row": 97,
+    "group_id": "handoff-train-deadline_changed-05",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the budget forecast",
+      "deadline": "Monday, October 12, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0099",
+    "split": "train",
+    "row": 98,
+    "group_id": "handoff-train-deadline_changed-02",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the purchase order",
+      "deadline": "Wednesday, August 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0100",
+    "split": "train",
+    "row": 99,
+    "group_id": "handoff-train-deadline_changed-02",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the purchase order",
+      "deadline": "Wednesday, August 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0101",
+    "split": "train",
+    "row": 100,
+    "group_id": "handoff-train-deadline_changed-01",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Wren",
+      "action": "prepare the budget forecast",
+      "deadline": "Wednesday, September 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0102",
+    "split": "train",
+    "row": 101,
+    "group_id": "handoff-train-deadline_changed-01",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Wren",
+      "action": "prepare the budget forecast",
+      "deadline": "Wednesday, September 2, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0103",
+    "split": "train",
+    "row": 102,
+    "group_id": "handoff-train-deadline_changed-06",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Maya",
+      "action": "submit the payment report",
+      "deadline": "Saturday, September 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0104",
+    "split": "train",
+    "row": 103,
+    "group_id": "handoff-train-deadline_changed-06",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Maya",
+      "action": "submit the payment report",
+      "deadline": "Saturday, September 26, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0105",
+    "split": "train",
+    "row": 104,
+    "group_id": "handoff-train-deadline_changed-18",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Finn",
+      "action": "submit the contract register",
+      "deadline": "Wednesday, October 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0106",
+    "split": "train",
+    "row": 105,
+    "group_id": "handoff-train-deadline_changed-18",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Finn",
+      "action": "submit the contract register",
+      "deadline": "Wednesday, October 28, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0107",
+    "split": "train",
+    "row": 106,
+    "group_id": "handoff-train-deadline_changed-14",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Aiden",
+      "action": "submit the tax summary",
+      "deadline": "Sunday, September 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0108",
+    "split": "train",
+    "row": 107,
+    "group_id": "handoff-train-deadline_changed-14",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Aiden",
+      "action": "submit the tax summary",
+      "deadline": "Sunday, September 6, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0109",
+    "split": "train",
+    "row": 108,
+    "group_id": "handoff-train-deadline_changed-11",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Isaac",
+      "action": "prepare the expense ledger",
+      "deadline": "Thursday, August 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0110",
+    "split": "train",
+    "row": 109,
+    "group_id": "handoff-train-deadline_changed-11",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Isaac",
+      "action": "prepare the expense ledger",
+      "deadline": "Thursday, August 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0111",
+    "split": "train",
+    "row": 110,
+    "group_id": "handoff-train-deadline_changed-13",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Daniel",
+      "action": "submit the audit packet",
+      "deadline": "Friday, November 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0112",
+    "split": "train",
+    "row": 111,
+    "group_id": "handoff-train-deadline_changed-13",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Daniel",
+      "action": "submit the audit packet",
+      "deadline": "Friday, November 13, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0113",
+    "split": "train",
+    "row": 112,
+    "group_id": "handoff-train-deadline_changed-12",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Olivia",
+      "action": "reconcile the budget forecast",
+      "deadline": "Friday, July 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0114",
+    "split": "train",
+    "row": 113,
+    "group_id": "handoff-train-deadline_changed-12",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Olivia",
+      "action": "reconcile the budget forecast",
+      "deadline": "Friday, July 24, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0115",
+    "split": "train",
+    "row": 114,
+    "group_id": "handoff-train-deadline_changed-20",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Farah",
+      "action": "reconcile the contract register",
+      "deadline": "Sunday, August 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0116",
+    "split": "train",
+    "row": 115,
+    "group_id": "handoff-train-deadline_changed-20",
+    "template_family": "train_deadline_changed_b",
+    "expected": {
+      "owner": "Farah",
+      "action": "reconcile the contract register",
+      "deadline": "Sunday, August 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0117",
+    "split": "train",
+    "row": 116,
+    "group_id": "handoff-train-deadline_changed-03",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Elena",
+      "action": "submit the vendor invoice",
+      "deadline": "Saturday, August 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0118",
+    "split": "train",
+    "row": 117,
+    "group_id": "handoff-train-deadline_changed-03",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Elena",
+      "action": "submit the vendor invoice",
+      "deadline": "Saturday, August 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0119",
+    "split": "train",
+    "row": 118,
+    "group_id": "handoff-train-deadline_changed-09",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Farah",
+      "action": "reconcile the payment report",
+      "deadline": "Thursday, November 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0120",
+    "split": "train",
+    "row": 119,
+    "group_id": "handoff-train-deadline_changed-09",
+    "template_family": "train_deadline_changed_a",
+    "expected": {
+      "owner": "Farah",
+      "action": "reconcile the payment report",
+      "deadline": "Thursday, November 5, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0021",
+    "split": "dev",
+    "row": 20,
+    "group_id": "handoff-dev-deadline_changed-04",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Daniel",
+      "action": "reconcile the purchase order",
+      "deadline": "Monday, September 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0022",
+    "split": "dev",
+    "row": 21,
+    "group_id": "handoff-dev-deadline_changed-04",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Daniel",
+      "action": "reconcile the purchase order",
+      "deadline": "Monday, September 14, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0023",
+    "split": "dev",
+    "row": 22,
+    "group_id": "handoff-dev-deadline_changed-01",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the expense ledger",
+      "deadline": "Tuesday, September 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0024",
+    "split": "dev",
+    "row": 23,
+    "group_id": "handoff-dev-deadline_changed-01",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Pavel",
+      "action": "submit the expense ledger",
+      "deadline": "Tuesday, September 22, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0025",
+    "split": "dev",
+    "row": 24,
+    "group_id": "handoff-dev-deadline_changed-02",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Colin",
+      "action": "reconcile the compliance export",
+      "deadline": "Wednesday, September 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0026",
+    "split": "dev",
+    "row": 25,
+    "group_id": "handoff-dev-deadline_changed-02",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Colin",
+      "action": "reconcile the compliance export",
+      "deadline": "Wednesday, September 30, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0027",
+    "split": "dev",
+    "row": 26,
+    "group_id": "handoff-dev-deadline_changed-05",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Grace",
+      "action": "reconcile the evidence bundle",
+      "deadline": "Saturday, August 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0028",
+    "split": "dev",
+    "row": 27,
+    "group_id": "handoff-dev-deadline_changed-05",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Grace",
+      "action": "reconcile the evidence bundle",
+      "deadline": "Saturday, August 29, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0029",
+    "split": "dev",
+    "row": 28,
+    "group_id": "handoff-dev-deadline_changed-03",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Grace",
+      "action": "prepare the vendor invoice",
+      "deadline": "Tuesday, October 20, 2026"
+    }
+  },
+  {
+    "id": "handoff-dev-0030",
+    "split": "dev",
+    "row": 29,
+    "group_id": "handoff-dev-deadline_changed-03",
+    "template_family": "dev_deadline_changed",
+    "expected": {
+      "owner": "Grace",
+      "action": "prepare the vendor invoice",
+      "deadline": "Tuesday, October 20, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0021",
+    "split": "test",
+    "row": 20,
+    "group_id": "handoff-test-deadline_changed-03",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Kira",
+      "action": "reconcile the expense ledger",
+      "deadline": "Sunday, November 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0022",
+    "split": "test",
+    "row": 21,
+    "group_id": "handoff-test-deadline_changed-03",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Kira",
+      "action": "reconcile the expense ledger",
+      "deadline": "Sunday, November 1, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0023",
+    "split": "test",
+    "row": 22,
+    "group_id": "handoff-test-deadline_changed-01",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Victor",
+      "action": "prepare the contract register",
+      "deadline": "Friday, September 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0024",
+    "split": "test",
+    "row": 23,
+    "group_id": "handoff-test-deadline_changed-01",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Victor",
+      "action": "prepare the contract register",
+      "deadline": "Friday, September 18, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0025",
+    "split": "test",
+    "row": 24,
+    "group_id": "handoff-test-deadline_changed-05",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Daniel",
+      "action": "reconcile the vendor invoice",
+      "deadline": "Thursday, September 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0026",
+    "split": "test",
+    "row": 25,
+    "group_id": "handoff-test-deadline_changed-05",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Daniel",
+      "action": "reconcile the vendor invoice",
+      "deadline": "Thursday, September 10, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0027",
+    "split": "test",
+    "row": 26,
+    "group_id": "handoff-test-deadline_changed-02",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Noah",
+      "action": "prepare the compliance export",
+      "deadline": "Monday, November 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0028",
+    "split": "test",
+    "row": 27,
+    "group_id": "handoff-test-deadline_changed-02",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Noah",
+      "action": "prepare the compliance export",
+      "deadline": "Monday, November 9, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0029",
+    "split": "test",
+    "row": 28,
+    "group_id": "handoff-test-deadline_changed-04",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Aiden",
+      "action": "reconcile the audit packet",
+      "deadline": "Tuesday, August 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-test-0030",
+    "split": "test",
+    "row": 29,
+    "group_id": "handoff-test-deadline_changed-04",
+    "template_family": "test_deadline_changed",
+    "expected": {
+      "owner": "Aiden",
+      "action": "reconcile the audit packet",
+      "deadline": "Tuesday, August 25, 2026"
+    }
+  },
+  {
+    "id": "handoff-train-0121",
+    "split": "train",
+    "row": 120,
+    "group_id": "handoff-train-no_deadline-19",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Owen",
+      "action": "archive the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0122",
+    "split": "train",
+    "row": 121,
+    "group_id": "handoff-train-no_deadline-19",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Owen",
+      "action": "archive the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0123",
+    "split": "train",
+    "row": 122,
+    "group_id": "handoff-train-no_deadline-15",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "document the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0124",
+    "split": "train",
+    "row": 123,
+    "group_id": "handoff-train-no_deadline-15",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "document the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0125",
+    "split": "train",
+    "row": 124,
+    "group_id": "handoff-train-no_deadline-09",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Nia",
+      "action": "organize the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0126",
+    "split": "train",
+    "row": 125,
+    "group_id": "handoff-train-no_deadline-09",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Nia",
+      "action": "organize the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0127",
+    "split": "train",
+    "row": 126,
+    "group_id": "handoff-train-no_deadline-13",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "document the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0128",
+    "split": "train",
+    "row": 127,
+    "group_id": "handoff-train-no_deadline-13",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Imani",
+      "action": "document the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0129",
+    "split": "train",
+    "row": 128,
+    "group_id": "handoff-train-no_deadline-04",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "archive the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0130",
+    "split": "train",
+    "row": 129,
+    "group_id": "handoff-train-no_deadline-04",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Hugo",
+      "action": "archive the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0131",
+    "split": "train",
+    "row": 130,
+    "group_id": "handoff-train-no_deadline-03",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Zane",
+      "action": "archive the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0132",
+    "split": "train",
+    "row": 131,
+    "group_id": "handoff-train-no_deadline-03",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Zane",
+      "action": "archive the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0133",
+    "split": "train",
+    "row": 132,
+    "group_id": "handoff-train-no_deadline-08",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "document the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0134",
+    "split": "train",
+    "row": 133,
+    "group_id": "handoff-train-no_deadline-08",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "document the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0135",
+    "split": "train",
+    "row": 134,
+    "group_id": "handoff-train-no_deadline-05",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Uma",
+      "action": "organize the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0136",
+    "split": "train",
+    "row": 135,
+    "group_id": "handoff-train-no_deadline-05",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Uma",
+      "action": "organize the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0137",
+    "split": "train",
+    "row": 136,
+    "group_id": "handoff-train-no_deadline-20",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "organize the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0138",
+    "split": "train",
+    "row": 137,
+    "group_id": "handoff-train-no_deadline-20",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "organize the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0139",
+    "split": "train",
+    "row": 138,
+    "group_id": "handoff-train-no_deadline-16",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Nia",
+      "action": "organize the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0140",
+    "split": "train",
+    "row": 139,
+    "group_id": "handoff-train-no_deadline-16",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Nia",
+      "action": "organize the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0141",
+    "split": "train",
+    "row": 140,
+    "group_id": "handoff-train-no_deadline-10",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Tessa",
+      "action": "organize the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0142",
+    "split": "train",
+    "row": 141,
+    "group_id": "handoff-train-no_deadline-10",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Tessa",
+      "action": "organize the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0143",
+    "split": "train",
+    "row": 142,
+    "group_id": "handoff-train-no_deadline-06",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Aiden",
+      "action": "document the asset catalog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0144",
+    "split": "train",
+    "row": 143,
+    "group_id": "handoff-train-no_deadline-06",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Aiden",
+      "action": "document the asset catalog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0145",
+    "split": "train",
+    "row": 144,
+    "group_id": "handoff-train-no_deadline-11",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Liam",
+      "action": "archive the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0146",
+    "split": "train",
+    "row": 145,
+    "group_id": "handoff-train-no_deadline-11",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Liam",
+      "action": "archive the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0147",
+    "split": "train",
+    "row": 146,
+    "group_id": "handoff-train-no_deadline-02",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "document the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0148",
+    "split": "train",
+    "row": 147,
+    "group_id": "handoff-train-no_deadline-02",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Pavel",
+      "action": "document the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0149",
+    "split": "train",
+    "row": 148,
+    "group_id": "handoff-train-no_deadline-18",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "document the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0150",
+    "split": "train",
+    "row": 149,
+    "group_id": "handoff-train-no_deadline-18",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Ava",
+      "action": "document the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0151",
+    "split": "train",
+    "row": 150,
+    "group_id": "handoff-train-no_deadline-12",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Tessa",
+      "action": "organize the asset catalog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0152",
+    "split": "train",
+    "row": 151,
+    "group_id": "handoff-train-no_deadline-12",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Tessa",
+      "action": "organize the asset catalog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0153",
+    "split": "train",
+    "row": 152,
+    "group_id": "handoff-train-no_deadline-07",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Isaac",
+      "action": "organize the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0154",
+    "split": "train",
+    "row": 153,
+    "group_id": "handoff-train-no_deadline-07",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Isaac",
+      "action": "organize the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0155",
+    "split": "train",
+    "row": 154,
+    "group_id": "handoff-train-no_deadline-17",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Isaac",
+      "action": "document the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0156",
+    "split": "train",
+    "row": 155,
+    "group_id": "handoff-train-no_deadline-17",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Isaac",
+      "action": "document the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0157",
+    "split": "train",
+    "row": 156,
+    "group_id": "handoff-train-no_deadline-01",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Owen",
+      "action": "archive the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0158",
+    "split": "train",
+    "row": 157,
+    "group_id": "handoff-train-no_deadline-01",
+    "template_family": "train_no_deadline_a",
+    "expected": {
+      "owner": "Owen",
+      "action": "archive the knowledge base",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0159",
+    "split": "train",
+    "row": 158,
+    "group_id": "handoff-train-no_deadline-14",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Elena",
+      "action": "archive the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-train-0160",
+    "split": "train",
+    "row": 159,
+    "group_id": "handoff-train-no_deadline-14",
+    "template_family": "train_no_deadline_b",
+    "expected": {
+      "owner": "Elena",
+      "action": "archive the project backlog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0031",
+    "split": "dev",
+    "row": 30,
+    "group_id": "handoff-dev-no_deadline-03",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Xander",
+      "action": "organize the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0032",
+    "split": "dev",
+    "row": 31,
+    "group_id": "handoff-dev-no_deadline-03",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Xander",
+      "action": "organize the equipment register",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0033",
+    "split": "dev",
+    "row": 32,
+    "group_id": "handoff-dev-no_deadline-04",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Owen",
+      "action": "document the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0034",
+    "split": "dev",
+    "row": 33,
+    "group_id": "handoff-dev-no_deadline-04",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Owen",
+      "action": "document the workspace folders",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0035",
+    "split": "dev",
+    "row": 34,
+    "group_id": "handoff-dev-no_deadline-01",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Hugo",
+      "action": "archive the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0036",
+    "split": "dev",
+    "row": 35,
+    "group_id": "handoff-dev-no_deadline-01",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Hugo",
+      "action": "archive the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0037",
+    "split": "dev",
+    "row": 36,
+    "group_id": "handoff-dev-no_deadline-02",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Noah",
+      "action": "organize the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0038",
+    "split": "dev",
+    "row": 37,
+    "group_id": "handoff-dev-no_deadline-02",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Noah",
+      "action": "organize the handover guide",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0039",
+    "split": "dev",
+    "row": 38,
+    "group_id": "handoff-dev-no_deadline-05",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Gabe",
+      "action": "document the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-dev-0040",
+    "split": "dev",
+    "row": 39,
+    "group_id": "handoff-dev-no_deadline-05",
+    "template_family": "dev_no_deadline",
+    "expected": {
+      "owner": "Gabe",
+      "action": "document the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0031",
+    "split": "test",
+    "row": 30,
+    "group_id": "handoff-test-no_deadline-01",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Uma",
+      "action": "organize the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0032",
+    "split": "test",
+    "row": 31,
+    "group_id": "handoff-test-no_deadline-01",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Uma",
+      "action": "organize the contact directory",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0033",
+    "split": "test",
+    "row": 32,
+    "group_id": "handoff-test-no_deadline-05",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Kira",
+      "action": "document the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0034",
+    "split": "test",
+    "row": 33,
+    "group_id": "handoff-test-no_deadline-05",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Kira",
+      "action": "document the inventory sheet",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0035",
+    "split": "test",
+    "row": 34,
+    "group_id": "handoff-test-no_deadline-03",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Pavel",
+      "action": "archive the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0036",
+    "split": "test",
+    "row": 35,
+    "group_id": "handoff-test-no_deadline-03",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Pavel",
+      "action": "archive the onboarding notes",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0037",
+    "split": "test",
+    "row": 36,
+    "group_id": "handoff-test-no_deadline-02",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Keiko",
+      "action": "archive the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0038",
+    "split": "test",
+    "row": 37,
+    "group_id": "handoff-test-no_deadline-02",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Keiko",
+      "action": "archive the maintenance log",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0039",
+    "split": "test",
+    "row": 38,
+    "group_id": "handoff-test-no_deadline-04",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Grace",
+      "action": "archive the asset catalog",
+      "deadline": null
+    }
+  },
+  {
+    "id": "handoff-test-0040",
+    "split": "test",
+    "row": 39,
+    "group_id": "handoff-test-no_deadline-04",
+    "template_family": "test_no_deadline",
+    "expected": {
+      "owner": "Grace",
+      "action": "archive the asset catalog",
+      "deadline": null
+    }
+  }
+]
